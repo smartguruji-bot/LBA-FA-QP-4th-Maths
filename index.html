@@ -2,953 +2,1209 @@
 <html lang="mr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1e1b4b">
-<meta name="description" content="इयत्ता 5 वी गणित विषयासाठी मराठी माध्यमातील LBA आधारित प्रश्नपत्रिका जनरेटर - SmartGuruji.">
-<title>इयत्ता 5 वी गणित LBA प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>इयत्ता 4 थी गणित (मराठी माध्यम) - LBA / FA 15/20/30 गुण प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-
-/* =========================================================
-   SMARTGURUJI CLASS 5 MATHS LBA GENERATOR
-   UNIQUE CLASSES & IDS FOR WORDPRESS / BLOCKSY SECURITY
-   ========================================================= */
-
-#sgM5LbaWrapper,
-#sgM5LbaWrapper * {
-    box-sizing: border-box;
-}
-
-#sgM5LbaWrapper {
-    width: 100%;
-    max-width: 1180px;
-    margin: 28px auto;
-    padding: 0 10px;
-    font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", "Segoe UI", Arial, sans-serif;
-    color: #1e293b;
-}
-
-/* MAIN APP SHELL */
-#sgM5LbaWrapper .sg5-app-shell {
-    position: relative;
-    overflow: hidden;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 24px;
-    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
-}
-
-/* TOP HERO SECTION */
-#sgM5LbaWrapper .sg5-hero-banner {
-    position: relative;
-    overflow: hidden;
-    padding: 35px 25px 30px;
-    text-align: center;
-    color: #ffffff;
-    background: linear-gradient(135deg, #0ea5e9 0%, #3730a3 50%, #1e1b4b 100%);
-}
-
-#sgM5LbaWrapper .sg5-brand-flex {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 15px;
-}
-
-#sgM5LbaWrapper .sg5-logo-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-    border: 1px solid rgba(255,255,255,0.4);
-    border-radius: 14px;
-    background: rgba(255,255,255,0.15);
-    font-size: 1.5rem;
-    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-}
-
-#sgM5LbaWrapper .sg5-brand-title {
-    margin: 0 !important;
-    color: #ffffff !important;
-    font-size: 1.75rem !important;
-    font-weight: 900;
-    letter-spacing: 0.5px;
-}
-
-#sgM5LbaWrapper .sg5-main-heading {
-    position: relative;
-    z-index: 2;
-    margin: 0;
-    color: #f8fafc !important;
-    font-size: 1.35rem !important;
-    font-weight: 800;
-}
-
-#sgM5LbaWrapper .sg5-tags {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 15px;
-    position: relative;
-    z-index: 2;
-}
-
-#sgM5LbaWrapper .sg5-tag {
-    padding: 6px 14px;
-    border: 1px solid rgba(255,255,255,0.3);
-    border-radius: 50px;
-    background: rgba(0,0,0,0.2);
-    font-size: 1.2rem;
-    font-weight: 700;
-}
-
-/* WORKSPACE */
-#sgM5LbaWrapper .sg5-workspace {
-    padding: 30px;
-    background: #f8fafc;
-}
-
-#sgM5LbaWrapper .sg5-input-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-#sgM5LbaWrapper .sg5-form-group {
-    background: #ffffff;
-    padding: 20px;
-    border: 1px solid #cbd5e1;
-    border-radius: 16px;
-    box-shadow: 0 4px 6px rgba(15, 23, 42, 0.03);
-}
-
-#sgM5LbaWrapper .sg5-label-row {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-}
-
-#sgM5LbaWrapper .sg5-step-badge {
-    background: #e2e8f0;
-    color: #334155;
-    padding: 4px 10px;
-    border-radius: 8px;
-    font-size: 1.2rem;
-    font-weight: 900;
-}
-
-#sgM5LbaWrapper .sg5-form-label {
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: #1e293b;
-    margin: 0;
-}
-
-#sgM5LbaWrapper .sg5-control {
-    width: 100%;
-    padding: 12px 15px;
-    border: 2px solid #cbd5e1;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 1.2rem;
-    font-weight: 600;
-    color: #0f172a;
-    transition: all 0.2s ease;
-}
-
-#sgM5LbaWrapper .sg5-control:focus {
-    outline: none;
-    border-color: #0ea5e9;
-    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
-}
-
-/* ACTION BUTTONS */
-#sgM5LbaWrapper .sg5-actions-panel {
-    margin-top: 25px;
-    padding: 20px;
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 16px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-}
-
-#sgM5LbaWrapper .sg5-btn {
-    padding: 14px;
-    border: none;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: #ffffff !important;
-    cursor: pointer;
-    transition: transform 0.2s, filter 0.2s;
-    text-align: center;
-}
-
-#sgM5LbaWrapper .sg5-btn:hover:not(:disabled) {
-    transform: translateY(-2px);
-    filter: brightness(1.1);
-}
-
-#sgM5LbaWrapper .sg5-btn:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-#sgM5LbaWrapper .sg5-btn-generate { background: #2563eb; }
-#sgM5LbaWrapper .sg5-btn-key { background: #d97706; }
-#sgM5LbaWrapper .sg5-btn-preview { background: #7c3aed; }
-#sgM5LbaWrapper .sg5-btn-print { background: #059669; }
-
-/* PREVIEW AREA */
-#sgM5LbaWrapper .sg5-preview-section {
-    display: none;
-    padding: 30px;
-    background: #e2e8f0;
-    border-top: 1px solid #cbd5e1;
-}
-
-#sgM5LbaWrapper .sg5-a4-sheet {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 0 auto;
-    padding: 15mm;
-    background: #ffffff;
-    color: #000000;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-    font-size: 1.2rem;
-    line-height: 1.5;
-    position: relative;
-    padding-bottom: 50px;
-}
-
-/* WATERMARK */
-#sgM5LbaWrapper .sg5-watermark {
-    position: absolute;
-    bottom: 15px;
-    right: 20px;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: rgba(0, 0, 0, 0.3);
-    font-style: italic;
-    pointer-events: none;
-    z-index: 10;
-}
-
-/* PAPER TYPOGRAPHY */
-#sgM5LbaWrapper .sg5-paper-header {
-    text-align: center;
-    border-bottom: 2px solid #000;
-    padding-bottom: 10px;
-    margin-bottom: 15px;
-}
-#sgM5LbaWrapper .sg5-school-title { font-size: 1.5rem; font-weight: 900; margin: 0; }
-#sgM5LbaWrapper .sg5-exam-title { font-size: 1.3rem; font-weight: 800; margin: 5px 0; }
-#sgM5LbaWrapper .sg5-meta-row { display: flex; justify-content: space-between; font-weight: 700; margin-top: 10px; font-size: 1.2rem; }
-#sgM5LbaWrapper .sg5-q-main { font-weight: 900; font-size: 1.2rem; margin: 15px 0 5px; }
-#sgM5LbaWrapper .sg5-q-sub { font-weight: 600; margin: 8px 0 4px 15px; }
-#sgM5LbaWrapper .sg5-options { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-left: 30px; margin-bottom: 10px; }
-#sgM5LbaWrapper .sg5-ans-line { width: 95%; height: 20px; border-bottom: 1px dotted #666; margin: 5px 0 10px 30px; }
-#sgM5LbaWrapper .sg5-ans-box { width: 95%; height: 60px; border: 1px solid #999; margin: 5px 0 10px 30px; }
-
-/* ANSWER KEY STYLING */
-#sgM5LbaWrapper .sg5-key-sheet {
-    display: none; 
-    margin-top: 20px;
-    border-top: 3px dashed #cbd5e1;
-    padding-top: 20px;
-}
-#sgM5LbaWrapper .sg5-key-title {
-    text-align: center; font-size: 20px; font-weight: 900; text-decoration: underline; margin-bottom: 15px;
-}
-#sgM5LbaWrapper .sg5-key-ans { font-weight: 800; color: #b91c1c; margin-left: 30px; margin-bottom: 5px;}
-
-/* RESPONSIVE */
-@media(max-width: 900px) {
-    #sgM5LbaWrapper .sg5-input-grid, #sgM5LbaWrapper .sg5-actions-panel { grid-template-columns: 1fr 1fr; }
-}
-@media(max-width: 600px) {
-    #sgM5LbaWrapper .sg5-input-grid, #sgM5LbaWrapper .sg5-actions-panel { grid-template-columns: 1fr; }
-    #sgM5LbaWrapper .sg5-a4-sheet { width: 100%; padding: 10px; }
-}
-
-
-
-
-/* GitHub Pages / mobile / isolated printing improvements */
-#sgM5LbaWrapper .sg5-preview-section {
-    overflow-x: auto;
-}
-#sgM5LbaWrapper .sg5-a4-sheet {
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-#sgM5LbaWrapper .sg5-control,
-#sgM5LbaWrapper .sg5-btn {
-    min-height: 46px;
-}
-@media (max-width: 600px) {
-    #sgM5LbaWrapper .sg5-workspace { padding: 16px; }
-    #sgM5LbaWrapper .sg5-form-group { padding: 16px; }
-    #sgM5LbaWrapper .sg5-hero-banner { padding: 25px 14px; }
-    #sgM5LbaWrapper .sg5-brand-title { font-size: 1.5rem !important; }
-    #sgM5LbaWrapper .sg5-main-heading { font-size: 1.2rem !important; }
-    #sgM5LbaWrapper .sg5-a4-sheet { min-width: 0; }
-}
-
+body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
+#sg4MathLba26Root,#sg4MathLba26Root *{box-sizing:border-box}
+#sg4MathLba26Root{width:100%;max-width:1180px;margin:20px auto;padding:0 10px;font-family:"Mukta","Noto Sans Devanagari","Nirmala UI",Mangal,sans-serif!important;color:#1e293b!important;font-size:1.2rem;line-height:1.55}
+#sg4MathLba26Root .sg4m26-shell{background:#fff;border:1px solid #e2e8f0;border-radius:22px;overflow:hidden;box-shadow:0 18px 38px rgba(15,23,42,.08)}
+#sg4MathLba26Root .sg4m26-hero{padding:28px 20px 24px;text-align:center;color:#fff!important;background:linear-gradient(135deg,#1d4ed8,#0369a1 52%,#0f766e)}
+#sg4MathLba26Root .sg4m26-brand{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:8px}
+#sg4MathLba26Root .sg4m26-logo{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);font-size:26px}
+#sg4MathLba26Root .sg4m26-brand h2{margin:0!important;color:#fff!important;font-size:1.9rem!important;font-weight:800}
+#sg4MathLba26Root .sg4m26-hero h3{margin:0!important;color:#e0f2fe!important;font-size:1.35rem!important;font-weight:700}
+#sg4MathLba26Root .sg4m26-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+#sg4MathLba26Root .sg4m26-tag{padding:5px 13px;border-radius:999px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.28);color:#fff!important;font-size:.92rem;font-weight:700}
+#sg4MathLba26Root .sg4m26-work{padding:24px;background:#f8fafc}
+#sg4MathLba26Root .sg4m26-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#sg4MathLba26Root .sg4m26-card{background:#fff;border:1px solid #cbd5e1;border-radius:16px;padding:16px 18px;box-shadow:0 4px 8px rgba(15,23,42,.03)}
+#sg4MathLba26Root .sg4m26-full{grid-column:1/-1}
+#sg4MathLba26Root .sg4m26-label{display:flex;align-items:center;gap:9px;margin-bottom:9px;font-weight:800;font-size:1.08rem;color:#0f172a!important}
+#sg4MathLba26Root .sg4m26-step{padding:2px 9px;border-radius:8px;background:#dbeafe;color:#1d4ed8!important;font-size:.86rem;font-weight:800}
+#sg4MathLba26Root .sg4m26-control{width:100%;padding:10px 13px;border:2px solid #cbd5e1;border-radius:10px;background:#fff!important;color:#0f172a!important;font:600 1.05rem inherit}
+#sg4MathLba26Root .sg4m26-control:focus{outline:none;border-color:#1d4ed8;box-shadow:0 0 0 3px rgba(29,78,216,.15)}
+#sg4MathLba26Root .sg4m26-marksTabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#sg4MathLba26Root .sg4m26-modeTabs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sg4MathLba26Root .sg4m26-tabBtn,#sg4MathLba26Root .sg4m26-markBtn{padding:11px 12px;border:2px solid #cbd5e1;border-radius:12px;background:#f8fafc;color:#1e293b!important;font:700 1.02rem inherit;cursor:pointer;transition:.2s;text-align:center}
+#sg4MathLba26Root .sg4m26-tabBtn:hover,#sg4MathLba26Root .sg4m26-markBtn:hover{border-color:#1d4ed8;background:#eff6ff}
+#sg4MathLba26Root .sg4m26-tabBtn.sg4m26-active,#sg4MathLba26Root .sg4m26-markBtn.sg4m26-active{background:linear-gradient(135deg,#1d4ed8,#0369a1)!important;color:#fff!important;border-color:transparent;box-shadow:0 4px 12px rgba(29,78,216,.22)}
+#sg4MathLba26Root .sg4m26-lesson-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+#sg4MathLba26Root .sg4m26-catTabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#sg4MathLba26Root .sg4m26-catBtn{padding:5px 13px;border:1px solid #94a3b8;border-radius:20px;background:#fff;color:#1e293b!important;font:700 .92rem inherit;cursor:pointer}
+#sg4MathLba26Root .sg4m26-catBtn.sg4m26-catOn{background:#1d4ed8!important;color:#fff!important;border-color:#1d4ed8}
+#sg4MathLba26Root .sg4m26-selectall{padding:7px 13px;border:0;border-radius:9px;background:#334155!important;color:#fff!important;font:700 .94rem inherit;cursor:pointer}
+#sg4MathLba26Root .sg4m26-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#sg4MathLba26Root .sg4m26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:1rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important}
+#sg4MathLba26Root .sg4m26-lesson:hover{background:#eff6ff!important;border-color:#93c5fd}
+#sg4MathLba26Root .sg4m26-lesson input{width:18px;height:18px;margin-top:3px;accent-color:#1d4ed8;flex-shrink:0}
+#sg4MathLba26Root .sg4m26-badge{display:inline-block!important;padding:1px 6px;border-radius:5px;font-size:.76rem!important;font-weight:800!important;margin-right:4px}
+#sg4MathLba26Root .sg4m26-bS1{background:#dbeafe!important;color:#1e40af!important}
+#sg4MathLba26Root .sg4m26-bS2{background:#fce7f3!important;color:#9d174d!important}
+#sg4MathLba26Root .sg4m26-actions{margin-top:18px;padding:16px;background:#fff;border:1px solid #cbd5e1;border-radius:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#sg4MathLba26Root .sg4m26-btn{width:100%;padding:12px 10px;border:0;border-radius:10px;color:#fff!important;font:800 1rem inherit;cursor:pointer;transition:.2s;box-shadow:0 5px 12px rgba(15,23,42,.11)}
+#sg4MathLba26Root .sg4m26-btn:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.06)}
+#sg4MathLba26Root .sg4m26-btn:disabled{opacity:.5;cursor:not-allowed}
+#sg4MathLba26Root .sg4m26-generate{background:linear-gradient(135deg,#7c3aed,#5b21b6)!important}
+#sg4MathLba26Root .sg4m26-key{background:#d97706!important}
+#sg4MathLba26Root .sg4m26-preview{background:#2563eb!important}
+#sg4MathLba26Root .sg4m26-print{background:#059669!important}
+#sg4MathLba26Root .sg4m26-status{display:none;margin-top:14px;padding:10px 14px;border-radius:10px;font-size:1.02rem;font-weight:700;text-align:center}
+#sg4MathLba26Root .sg4m26-ok{display:block;background:#dcfce7;color:#166534;border:1px solid #86efac}
+#sg4MathLba26Root .sg4m26-warn{display:block;background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+#sg4MathLba26Root .sg4m26-links{margin-top:16px;padding:14px 18px;background:#fff;border:1px solid #cbd5e1;border-radius:14px}
+#sg4MathLba26Root .sg4m26-linksTitle{font-weight:800;font-size:1.05rem;color:#0f172a;margin:0 0 8px}
+#sg4MathLba26Root .sg4m26-linksList{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+#sg4MathLba26Root .sg4m26-linksList a{display:inline-block;padding:7px 13px;border-radius:10px;background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af!important;font-weight:700;font-size:.96rem;text-decoration:none}
+#sg4MathLba26Root .sg4m26-linksList a:hover{background:#1d4ed8;color:#fff!important}
+#sg4MathLba26Root .sg4m26-previewArea{display:none;padding:24px;background:#e2e8f0;border-top:1px solid #cbd5e1;overflow-x:auto}
+#sg4MathLba26Root .sg4m26-previewBar{max-width:210mm;margin:0 auto 14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+#sg4MathLba26Root .sg4m26-miniTab{padding:7px 16px;border:2px solid #94a3b8;border-radius:50px;background:#fff;color:#1e293b!important;font:700 .98rem inherit;cursor:pointer}
+#sg4MathLba26Root .sg4m26-miniTab.sg4m26-active{background:#1d4ed8!important;color:#fff!important;border-color:#1d4ed8}
+#sg4MathLba26Root .sg4m26-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:13mm 14mm 20mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-size:16px;line-height:1.68;position:relative;border:2.5px solid #000;outline:1px solid #000;outline-offset:-6px}
+#sg4MathLba26Root .sg4m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:9px;margin-bottom:14px}
+#sg4MathLba26Root .sg4m26-school{font-size:21.5px;font-weight:800;margin:0;color:#000!important}
+#sg4MathLba26Root .sg4m26-test{font-size:17.5px;font-weight:800;margin:3px 0 4px;color:#000!important}
+#sg4MathLba26Root .sg4m26-lessonInfo{font-size:14px;font-weight:700;color:#1e293b;margin:0 0 5px}
+#sg4MathLba26Root .sg4m26-modeBadge{display:inline-block;padding:2px 10px;border:1px solid #000;border-radius:4px;font-size:13px;font-weight:800;margin-bottom:5px}
+#sg4MathLba26Root .sg4m26-meta{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:14.5px;font-weight:800;flex-wrap:wrap;padding:0 4px}
+#sg4MathLba26Root .sg4m26-studentRow{display:flex;justify-content:space-between;gap:10px;margin-top:8px;padding-top:7px;border-top:1px dashed #555;font-size:14px;font-weight:700;flex-wrap:wrap}
+#sg4MathLba26Root .sg4m26-sec{margin-bottom:13px}
+#sg4MathLba26Root .sg4m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:16.5px;font-weight:800;margin:13px 0 7px;padding-bottom:3px;border-bottom:1px solid #94a3b8}
+#sg4MathLba26Root .sg4m26-qmarks{font-size:14px;font-weight:800;white-space:nowrap;margin-left:10px}
+#sg4MathLba26Root .sg4m26-qblock{margin:7px 0 11px;break-inside:avoid}
+#sg4MathLba26Root .sg4m26-q{margin:5px 0 4px 10px;font-weight:700}
+#sg4MathLba26Root .sg4m26-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;margin:4px 0 6px 24px;font-size:14.5px;font-weight:600;align-items:start}
+#sg4MathLba26Root .sg4m26-matchTbl{width:92%;margin:6px 0 10px 24px;border-collapse:collapse;font-size:14.5px}
+#sg4MathLba26Root .sg4m26-matchTbl th,#sg4MathLba26Root .sg4m26-matchTbl td{border:1px solid #333;padding:5px 9px;text-align:left}
+#sg4MathLba26Root .sg4m26-matchTbl th{background:#f1f5f9;font-weight:800}
+#sg4MathLba26Root .sg4m26-picBox{margin:6px 0 8px 24px;padding:8px 12px;border:1px solid #64748b;border-radius:8px;display:inline-block;background:#fff}
+#sg4MathLba26Root .sg4m26-picBox svg{display:block;max-width:270px;height:auto}
+#sg4MathLba26Root .sg4m26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:6px 0 11px 24px;font-size:14px;font-weight:700;color:#222}
+#sg4MathLba26Root .sg4m26-line{flex:1;height:25px;border-bottom:1.2px dotted #444}
+#sg4MathLba26Root .sg4m26-box{width:94%;height:88px;margin:6px 0 12px 24px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#e2e8f0 27px,#e2e8f0 28px)}
+#sg4MathLba26Root .sg4m26-medbox{height:122px}
+#sg4MathLba26Root .sg4m26-longbox{height:154px}
+#sg4MathLba26Root .sg4m26-qpOnly .sg4m26-qblock{margin:6px 0 8px}
+#sg4MathLba26Root .sg4m26-keySheet{display:none;margin-top:24px;border-top:3px dashed #94a3b8;padding-top:16px}
+#sg4MathLba26Root .sg4m26-keyTitle{text-align:center;text-decoration:underline;font-size:18px;font-weight:800;margin:0 0 12px}
+#sg4MathLba26Root .sg4m26-keyAns{margin:4px 0 4px 18px;color:#b91c1c;font-weight:700;font-size:14.5px}
+#sg4MathLba26Root .sg4m26-watermark{position:absolute;right:14px;bottom:9px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
+@media(max-width:900px){#sg4MathLba26Root .sg4m26-actions{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){#sg4MathLba26Root .sg4m26-grid,#sg4MathLba26Root .sg4m26-modeTabs,#sg4MathLba26Root .sg4m26-lessons{grid-template-columns:1fr}#sg4MathLba26Root .sg4m26-full{grid-column:auto}}
+@media(max-width:600px){#sg4MathLba26Root .sg4m26-work{padding:16px}#sg4MathLba26Root .sg4m26-actions{grid-template-columns:1fr;padding:14px}#sg4MathLba26Root .sg4m26-marksTabs{grid-template-columns:1fr}#sg4MathLba26Root .sg4m26-sheet{width:100%;min-height:auto;padding:12px;font-size:14.5px}#sg4MathLba26Root .sg4m26-options{grid-template-columns:1fr 1fr;margin-left:12px}#sg4MathLba26Root .sg4m26-ansLine,#sg4MathLba26Root .sg4m26-box,#sg4MathLba26Root .sg4m26-matchTbl,#sg4MathLba26Root .sg4m26-picBox{margin-left:8px;width:96%}}
 </style>
 </head>
 <body>
-<div id="sgM5LbaWrapper">
 
+<div id="sg4MathLba26Root">
+<div class="sg4m26-shell">
+<header class="sg4m26-hero">
+  <div class="sg4m26-brand"><div class="sg4m26-logo">📐</div><h2>SmartGuruji</h2></div>
+  <h3>इयत्ता 4 थी गणित (मराठी माध्यम) – LBA / FA प्रश्नपत्रिका जनरेटर</h3>
+  <div class="sg4m26-tags">
+    <span class="sg4m26-tag">📘 LBA 2026-27 प्रश्नपेढी</span>
+    <span class="sg4m26-tag">🎯 15 / 20 / 30 गुण टॅब</span>
+    <span class="sg4m26-tag">📚 सर्व 18 प्रकरणे</span>
+    <span class="sg4m26-tag">🖼️ चित्राधारित प्रश्न + उत्तरतालिका</span>
+  </div>
+</header>
 
+<section class="sg4m26-work">
+<div class="sg4m26-grid">
+  <div class="sg4m26-card">
+    <div class="sg4m26-label"><span class="sg4m26-step">1</span>शाळेचे नाव</div>
+    <input id="sg4m26School" class="sg4m26-control" type="text" placeholder="उदा. सरकारी मराठी उच्च प्राथमिक शाळा">
+  </div>
+  <div class="sg4m26-card">
+    <div class="sg4m26-label"><span class="sg4m26-step">2</span>चाचणीचे नाव</div>
+    <input id="sg4m26Test" class="sg4m26-control" type="text" placeholder="उदा. आकारिक मूल्यमापन (FA) / LBA चाचणी">
+  </div>
 
-<div class="sg5-app-shell">
-    
-    <!-- HEADER -->
-    <header class="sg5-hero-banner">
-        <div class="sg5-brand-flex">
-            <div class="sg5-logo-icon">📘</div>
-            <h2 class="sg5-brand-title">SmartGuruji</h2>
-        </div>
-        <h3 class="sg5-main-heading">इयत्ता 5 वी (गणित) – LBA प्रश्नपत्रिका जनरेटर</h3>
-        <div class="sg5-tags">
-            <span class="sg5-tag">📝 LBA आधारित</span>
-            <span class="sg5-tag">🎯 10 गुण</span>
-            <span class="sg5-tag">📄 A4 Print</span>
-            <span class="sg5-tag">✍️ मराठी माध्यम</span>
-        </div>
-    </header>
+  <div class="sg4m26-card">
+    <div class="sg4m26-label"><span class="sg4m26-step">3</span>एकूण गुण निवडा (Marks Tab)</div>
+    <div class="sg4m26-marksTabs" id="sg4m26MarksTabs">
+      <button type="button" class="sg4m26-markBtn sg4m26-active" data-marks="15">15 गुण</button>
+      <button type="button" class="sg4m26-markBtn" data-marks="20">20 गुण</button>
+      <button type="button" class="sg4m26-markBtn" data-marks="30">30 गुण</button>
+    </div>
+  </div>
 
-    <!-- WORKSPACE -->
-    <section class="sg5-workspace">
-        <div class="sg5-input-grid">
-            
-            <!-- School Name -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">01</span>
-                    <label class="sg5-form-label">शाळेचे नाव (School Name)</label>
-                </div>
-                <input type="text" id="sg5School" class="sg5-control" placeholder="उदा. सरकारी उच्च प्राथमिक शाळा">
-            </div>
+  <div class="sg4m26-card">
+    <div class="sg4m26-label"><span class="sg4m26-step">4</span>वेळ निवडा</div>
+    <select id="sg4m26Time" class="sg4m26-control">
+      <option value="30" selected="">वेळ: 30 मिनिटे</option>
+      <option value="45">वेळ: 45 मिनिटे</option>
+      <option value="60">वेळ: 60 मिनिटे</option>
+      <option value="90">वेळ: 90 मिनिटे</option>
+    </select>
+  </div>
 
-            <!-- Marks Selection -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">02</span>
-                    <label class="sg5-form-label">गुण निवडा (Marks)</label>
-                </div>
-                <select id="sg5Marks" class="sg5-control">
-                    <option value="10">10 गुण (10 Marks)</option>
-                </select>
-            </div>
+  <div class="sg4m26-card sg4m26-full">
+    <div class="sg4m26-label"><span class="sg4m26-step">5</span>पेपर / PDF चा प्रकार निवडा</div>
+    <div class="sg4m26-modeTabs">
+      <button type="button" class="sg4m26-tabBtn sg4m26-active" data-mode="qcas">📝 प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)</button>
+      <button type="button" class="sg4m26-tabBtn" data-mode="qp">📄 फक्त प्रश्नपत्रिका (Question Paper Only)</button>
+    </div>
+  </div>
 
-            <!-- Select Topic -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">03</span>
-                    <label class="sg5-form-label">पाठ निवडा (Select Chapter)</label>
-                </div>
-                <select id="sg5Chapter" class="sg5-control">
-                    <option value="1">1. 5 अंकी संख्या</option>
-                    <option value="2">2. बेरीज</option>
-                    <option value="3">3. वजाबाकी</option>
-                    <option value="4">4. अवयव आणि पट</option>
-                    <option value="5">5. अपूर्णांक</option>
-                    <option value="6">6. कोन</option>
-                    <option value="7">7. वर्तुळ रचना</option>
-                    <option value="8">8. लांबी</option>
-                    <option value="9">9. परिमिती आणि क्षेत्रफळ</option>
-                    <option value="10">10. माहिती संकलन व विवरण</option>
-                    <option value="11">11. गुणाकार</option>
-                    <option value="12">12. भागाकार</option>
-                    <option value="13">13. बौद्धिक अंकगणित</option>
-                    <option value="14">14. दशांश अपूर्णांक</option>
-                    <option value="15">15. आर्थिक व्यवहार (पैसे)</option>
-                    <option value="16">16. वजन आणि घनफळ</option>
-                    <option value="17">17. वेळ</option>
-                    <option value="18">18. सममितीय आकृत्या</option>
-                    <option value="19">19. त्रिमितीय आकृत्या</option>
-                    <option value="20">20. आकृतीबंध</option>
-                </select>
-            </div>
-            
-            
-            
-        </div>
-
-        <!-- ACTIONS -->
-        <div class="sg5-actions-panel">
-            <button id="sg5BtnGenerate" class="sg5-btn sg5-btn-generate">📄 पेपर तयार करा</button>
-            <button id="sg5BtnKey" class="sg5-btn sg5-btn-key" disabled="">🔑 उत्तरतालिका दाखवा/लपवा</button>
-            <button id="sg5BtnPreview" class="sg5-btn sg5-btn-preview" disabled="">👁️ Preview पाहा</button>
-            <button id="sg5BtnPrint" class="sg5-btn sg5-btn-print" disabled="">🖨️ Print / Save PDF</button>
-        </div>
-    </section>
-
-    <!-- PREVIEW AREA (QUESTION PAPER) -->
-    <section id="sg5PreviewArea" class="sg5-preview-section">
-        <div id="sg5PaperTarget" class="sg5-a4-sheet">
-            <!-- JS Will Inject Question Paper Here -->
-        </div>
-    </section>
-
+  <div class="sg4m26-card sg4m26-full">
+    <div class="sg4m26-lesson-head">
+      <div class="sg4m26-label" style="margin:0"><span class="sg4m26-step">6</span>एक किंवा अनेक प्रकरणे निवडा (सर्व 18 प्रकरणे)</div>
+      <button type="button" id="sg4m26SelectAll" class="sg4m26-selectall">दिसणारे सर्व निवडा / काढा</button>
+    </div>
+    <div class="sg4m26-catTabs" id="sg4m26CatTabs">
+      <button type="button" class="sg4m26-catBtn sg4m26-catOn" data-cat="all">सर्व (18)</button>
+      <button type="button" class="sg4m26-catBtn" data-cat="s1">प्रथम सत्र (प्रकरण 1 ते 9)</button>
+      <button type="button" class="sg4m26-catBtn" data-cat="s2">द्वितीय सत्र (प्रकरण 10 ते 18)</button>
+    </div>
+    <div class="sg4m26-lessons" id="sg4m26Lessons"></div>
+  </div>
 </div>
 
-
+<div class="sg4m26-actions">
+  <button type="button" id="sg4m26Generate" class="sg4m26-btn sg4m26-generate">📄 पेपर तयार करा</button>
+  <button type="button" id="sg4m26Key" class="sg4m26-btn sg4m26-key" disabled="">🔑 उत्तरतालिका दाखवा / लपवा</button>
+  <button type="button" id="sg4m26Preview" class="sg4m26-btn sg4m26-preview" disabled="">👁️ Preview पाहा</button>
+  <button type="button" id="sg4m26Print" class="sg4m26-btn sg4m26-print" disabled="">🖨️ Print / Save PDF</button>
 </div>
+<div id="sg4m26Status" class="sg4m26-status"></div>
+
+<div class="sg4m26-links">
+  <div class="sg4m26-linksTitle">🔗 इयत्ता 4 थी साठी इतर उपयुक्त नमुना प्रश्नपत्रिका (SmartGuruji):</div>
+  <ul class="sg4m26-linksList">
+    <li><a href="https://smartguruji.in/2026/03/sa-2-2025-26-model-qp-2-4th-maths.html" target="_blank" rel="noopener">📐 SA-2 Model Question Paper – 4th Maths</a></li>
+    <li><a href="https://smartguruji.in/2025/07/class-4-evs-lba-model-question-paper.html" target="_blank" rel="noopener">🌿 Class 4 EVS LBA Model Question Paper</a></li>
+  </ul>
+</div>
+</section>
+
+<section id="sg4m26PreviewArea" class="sg4m26-previewArea">
+  <div class="sg4m26-previewBar">
+    <button type="button" class="sg4m26-miniTab sg4m26-active" data-mode="qcas">📝 Question Cum Answer Sheet</button>
+    <button type="button" class="sg4m26-miniTab" data-mode="qp">📄 Question Paper Only</button>
+  </div>
+  <div id="sg4m26Paper" class="sg4m26-sheet"></div>
+</section>
+</div>
+</div>
+
 <script>
 (function(){
-    "use strict";
-    if(window.__SG5MathsLbaLoaded) return;
-    window.__SG5MathsLbaLoaded = true;
+"use strict";
+function initSg4Math26(){
+var root=document.getElementById("sg4MathLba26Root");
+if(!root||root.getAttribute("data-ready")==="1") return;
+root.setAttribute("data-ready","1");
 
-    /* DATABASE: Framework for Class 5 Maths Marathi Medium PDF Content */
-    /* 10 Marks Format: MCQ (2x1) + Fill/Short (2x1) + Solve (2x2) + Word Problem (1x2) = 10 Marks */
-    
-    var DB = {
-        "1": {
-            title: "5 अंकी संख्या",
-            mcq: [
-                { q: "१. 70,000 मधील दहा हजाराचे गट.", opts: ["2", "8", "7", "6"], ans: "7" },
-                { q: "२. 93,415 मधील 9 ची स्थानिक किंमत-", opts: ["9", "90000", "900", "9000"], ans: "90000" }
-            ],
-            fill: [
-                { q: "१. 75,384 च्या मागील संख्या लिहा.", ans: "75383" },
-                { q: "२. पस्तीस हजार चारशे बारा हे अंकात लिहा.", ans: "35,412" }
-            ],
-            solve: [
-                { q: "१. अधोरेखित अंकाची स्थानिक किंमत आणि दर्शनी किंमत लिहा: 82471 (येथे 8 अधोरेखित आहे)", ans: "स्थानिक किंमत: 80000, दर्शनी किंमत: 8" },
-                { q: "२. उतरत्या क्रमात लिहा: 32,654,  43,765,  21,435,  54,786", ans: "54,786,  43,765,  32,654,  21,435" }
-            ],
-            long: [
-                { q: "१. खालील संख्या विस्तार रूपात लिहा: 95,361", ans: "9 x 10,000 + 5 x 1,000 + 3 x 100 + 6 x 10 + 1 x 1" }
-            ]
-        },
-        "2": {
-            title: "बेरीज",
-            mcq: [
-                { q: "१. 20,000 + 30,000 = ?", opts: ["50,000", "60,000", "20,000", "40,000"], ans: "50,000" },
-                { q: "२. 40,000 + 12,000 = ?", opts: ["62,000", "52,000", "32,000", "12,000"], ans: "52,000" }
-            ],
-            fill: [
-                { q: "१. 69,000 + _____ = 70,000", ans: "1,000" },
-                { q: "२. 38,000 + 2,000 = _____", ans: "40,000" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 36,417 + 32,532 = ?", ans: "68,949" },
-                { q: "२. किंमत काढा: 25,700 + 2,246 + 16,413 = ?", ans: "44,359" }
-            ],
-            long: [
-                { q: "१. रामनहळळीची लोकसंख्या 12,389 आणि सोमनहळळीची लोकसंख्या 11,089 आहे. दोन्ही गावाची एकूण लोकसंख्या किती ?", ans: "23,478" }
-            ]
-        },
-        "3": {
-            title: "वजाबाकी",
-            mcq: [
-                { q: "१. 26235 - 12124 = 14111 ह्यामधील व्यवकलक कोणता?", opts: ["14111", "12124", "26235", "यापैकी नाही"], ans: "12124" },
-                { q: "२. वजा करावयाच्या संख्येला काय म्हणतात?", opts: ["व्यवकल्य", "व्यवकलक", "गुणक", "बाकी"], ans: "व्यवकलक" }
-            ],
-            fill: [
-                { q: "१. 40000 - 16543 = _____", ans: "23457" },
-                { q: "२. 20000 - 8625 = _____", ans: "11375" }
-            ],
-            solve: [
-                { q: "१. वजाबाकी करा: 42695 - 20746", ans: "21949" },
-                { q: "२. 67215 मधून किती वजा केल्यास 28941 होतात?", ans: "38274" }
-            ],
-            long: [
-                { q: "१. दोन संख्यांची बेरीज 87065 आहे. त्यामधील एक संख्या 49726 आहे तर दुसरी संख्या शोधा.", ans: "37339" }
-            ]
-        },
-        "4": {
-            title: "अवयव आणि पट",
-            mcq: [
-                { q: "१. खालीलपैकी 8 ची पट", opts: ["2", "6", "32", "4"], ans: "32" },
-                { q: "२. 15 चे अवयव कोणते?", opts: ["4, 3, 6, 5", "1, 2, 3, 4", "1, 3, 5, 15", "2, 4, 6, 8"], ans: "1, 3, 5, 15" }
-            ],
-            fill: [
-                { q: "१. 2 ही संख्या _________ आहे.", ans: "अविभाज्य" },
-                { q: "२. 10 ही संख्या _________ आहे.", ans: "भाज्य" }
-            ],
-            solve: [
-                { q: "१. 20 आणि 30 मधील तीनच्या पटीतील सर्व संख्या लिहा.", ans: "21, 24, 27" },
-                { q: "२. 6 आणि 15 चे सामायिक अवयव लिहा.", ans: "1, 3" }
-            ],
-            long: [
-                { q: "१. 48 चा अवयव वृक्ष तयार करा.", ans: "48 चे अवयव: 6 x 8, पुढे 6 चे 2 x 3 आणि 8 चे 2 x 4 (किंवा 2 x 2 x 2)." }
-            ]
-        },
-        "5": {
-            title: "अपूर्णांक",
-            mcq: [
-                { q: "१. 2/4 ह्या अपूर्णांकातील अंश कोणता?", opts: ["4", "2/4", "2", "4/2"], ans: "2" },
-                { q: "२. अर्धा हे अपूर्णांकात असे लिहितात-", opts: ["1/3", "2/3", "2/4", "1/2"], ans: "1/2" }
-            ],
-            fill: [
-                { q: "१. 6/12 चे संक्षिप्त रूप ________ आहे.", ans: "1/2" },
-                { q: "२. 3/7 मधील अंश ________ आहे.", ans: "3" }
-            ],
-            solve: [
-                { q: "१. दोन षष्ठमांश अंकात लिहा.", ans: "2/6" },
-                { q: "२. 12 चे 1/3 भाग म्हणजे किती?", ans: "4" }
-            ],
-            long: [
-                { q: "१. राजूने त्याच्याकडील 12 चॉकलेटपैकी 2/6 भाग आपल्या मित्राला दिला. तर राजूने मित्राला दिलेल्या चॉकलेटची संख्या किती?", ans: "4 चॉकलेट" }
-            ]
-        },
-        "6": {
-            title: "कोन",
-            mcq: [
-                { q: "१. घड्याळात 6.00 वाजले असताना काट्यांमधील कोन किती असतो?", opts: ["120°", "45°", "180°", "90°"], ans: "180°" },
-                { q: "२. सरळकोनाचे माप किती?", opts: ["80°", "90°", "45°", "180°"], ans: "180°" }
-            ],
-            fill: [
-                { q: "१. 90° पेक्षा कमी असलेल्या कोनाला ________ कोन म्हणतात.", ans: "लघुकोन" },
-                { q: "२. 90° च्या कोनाला ________ म्हणतात.", ans: "काटकोन" }
-            ],
-            solve: [
-                { q: "१. विशाल कोन 180 अंशाचा असतो. (चूक की बरोबर ओळखा)", ans: "चूक" },
-                { q: "२. घड्याळात 3 वाजले की 90 अंशाचा कोन दर्शवितो. (चूक की बरोबर ओळखा)[span_40][span_40]", ans: "बरोबर" }
-            ],
-            long: [
-                { q: "१. मापांच्या आधारे खालील कोनांचे वर्गीकरण करा: 110°, 90°, 15°, 180°", ans: "लघुकोन: 15°, काटकोन: 90°, विशालकोन: 110°, सरळकोन: 180°" }
-            ]
-        },
-        "7": {
-            title: "वर्तुळ रचना",
-            mcq: [
-                { q: "१. केंद्रबिंदूपासून परिघावरील बिंदूला जोडणारी रेषा म्हणजे काय?", opts: ["त्रिज्या", "व्यास", "ज्या", "वर्तुळखंड"], ans: "त्रिज्या" },
-                { q: "२. वर्तुळाला ________ नसतात.", opts: ["बिंदू", "त्रिज्या", "कडा", "परिघ"], ans: "कडा" }
-            ],
-            fill: [
-                { q: "१. एका वर्तुळाला फक्त एकच ________ असते.", ans: "केंद्रबिंदू" },
-                { q: "२. त्रिज्या व्यासाच्या ________ असते.", ans: "अर्धी" }
-            ],
-            solve: [
-                { q: "१. वर्तुळ म्हणजे काय?", ans: "एका प्रतलातील एका निश्चित बिंदूपासून समान अंतरावर काढलेली वक्राकार रेषा." },
-                { q: "२. वर्तुळातील त्रिज्यांची संख्या किती असते?", ans: "असंख्य" }
-            ],
-            long: [
-                { q: "१. भूमिती टूलबॉक्समधील साधनांची नावे सांगा.", ans: "मोजपट्टी, विभाजक, कैवार, कोनमापक, त्रिकोणी गुण्या." }
-            ]
-        },
-        "8": {
-            title: "लांबी",
-            mcq: [
-                { q: "१. वस्तूची लांबी मोजण्याचे प्रमाणित एकक कोणते?", opts: ["कि. मी.", "मीटर", "सें. मी.", "मी. मी."], ans: "मीटर" },
-                { q: "२. लांबी 9 कि.मी. म्हणजे किती मीटर?", opts: ["90 मी.", "9000 मी", "900 मी", "9 मी"], ans: "9000 मी" }
-            ],
-            fill: [
-                { q: "१. 642 सें.मी. म्हणजे ________ मीटर.", ans: "6.42" },
-                { q: "२. 1 किलोमीटर = ________ मीटर.", ans: "1000" }
-            ],
-            solve: [
-                { q: "१. 15 कि.मी.चे मीटर मध्ये रूपांतर करा.", ans: "15000 मी" },
-                { q: "२. 429 सेंटीमीटरचे मीटर मध्ये रूपांतर करा.", ans: "4.29 मी" }
-            ],
-            long: [
-                { q: "१. 22 मी. 71 सें. मी. व 14 मी. 30 सें. मी. ची बेरीज करा.", ans: "37 मी. 01 सें. मी." }
-            ]
-        },
-        "9": {
-            title: "परिमिती आणि क्षेत्रफळ",
-            mcq: [
-                { q: "१. आयताच्या विरुद्ध बाजू समान असतात.", opts: ["बरोबर", "चूक", "सांगता येत नाही", "पर्याय नाही"], ans: "बरोबर" },
-                { q: "२. 5 सेंटिमीटर बाजू असणाऱ्या चौरसाची परिमिती किती?", opts: ["12 सें.मी.", "20 सें.मी.", "15 सें.मी.", "6 सें.मी."], ans: "20 सें.मी." }
-            ],
-            fill: [
-                { q: "१. आयताची परिमिती = 2 x (________).", ans: "लांबी + रुंदी" },
-                { q: "२. चौरसाची परिमिती त्याच्या लांबीच्या ________ पट असते.", ans: "4" }
-            ],
-            solve: [
-                { q: "१. एका चौरसाकार मैदानाची लांबी 80 मीटर आहे तर परिमिती काढा.", ans: "320 मीटर" },
-                { q: "२. चौरसाकार पत्र्याची लांबी 21 सेमी आहे, तर क्षेत्रफळ काढा.", ans: "441 चौ. सें. मी." }
-            ],
-            long: [
-                { q: "१. एका आयताकार शेताची लांबी 150 मी. व रुंदी 120 मी. आहे तर त्या शेताचे क्षेत्रफळ किती?", ans: "18000 चौ.मी." }
-            ]
-        },
-        "10": {
-            title: "माहिती संकलन व विवरण",
-            mcq: [
-                { q: "१. संग्रहित माहिती चित्र रूपात दाखवण्यासाठी आवश्यक असणारी गोष्ट.", opts: ["चित्र", "नकाशा", "चित्रालेख", "आलेख"], ans: "चित्रालेख" },
-                { q: "२. माहिती उभ्या सरळ किंवा आडव्या स्तंभामध्ये दाखवण्याऱ्या आलेख.", opts: ["कच्चा आलेख", "स्तंभालेख", "चित्रालेख", "चौकआलेख"], ans: "स्तंभालेख" }
-            ],
-            fill: [
-                { q: "१. चित्रालेख म्हणजे काय?", ans: "संग्रहित माहिती चित्ररूपाने दाखवणे" },
-                { q: "२. 1 वर्तुळ = 5 विद्यार्थी, तर 4 वर्तुळे = ________ विद्यार्थी.", ans: "20" }
-            ],
-            solve: [
-                { q: "१. योग्य क्रम लावा: माहिती संग्रह, कोष्टक, वर्गीकरण, विश्लेषण", ans: "माहिती संग्रह, वर्गीकरण, कोष्टक, विश्लेषण" },
-                { q: "२. रवीकडे 10 चेंडू आणि राजूकडे 5 चेंडू आहेत. (1 चित्र = 5 चेंडू) हे चित्रालेखात कसे दाखवाल?", ans: "रवी = 2 चित्रे, राजू = 1 चित्र" }
-            ],
-            long: [
-                { q: "१. स्तंभालेख तयार करण्यासाठी वापरण्यात येणाऱ्या पायऱ्या कोणत्या?", ans: "काटकोनात छेदणाऱ्या रेषा काढणे, समान रुंदीचे स्तंभ घेणे, योग्य प्रमाण घेणे, स्तंभांना नाव आणि रंग देणे." }
-            ]
-        },
-        "11": {
-            title: "गुणाकार",
-            mcq: [
-                { q: "१. एका संख्येला दुसऱ्या संख्येने गुणले असता येणाऱ्या संख्येला काय म्हणतात?", opts: ["भागाकार", "बेरीज", "गुणाकार", "वजाबाकी"], ans: "गुणाकार" },
-                { q: "२. (4 x 5) x 3 = ?", opts: ["40", "90", "80", "60"], ans: "60" }
-            ],
-            fill: [
-                { q: "१. 30 x 700 = ________", ans: "21000" },
-                { q: "२. 156 x 137 चा गुणाकार ________ येतो.", ans: "21372" }
-            ],
-            solve: [
-                { q: "१. गुणाकार शोधा: 10093 x 3", ans: "30279" },
-                { q: "२. गुणाकार शोधा: 8261 x 8", ans: "66088" }
-            ],
-            long: [
-                { q: "१. एका शाळेत 28 खोल्या आहेत, प्रत्येक खोलीत 32 विद्यार्थी आहेत, तर त्या शाळेत एकूण विद्यार्थी किती ?", ans: "896 विद्यार्थी" }
-            ]
-        },
-        "12": {
-            title: "भागाकार",
-            mcq: [
-                { q: "१. वस्तूंना समान प्रमाणात विभागण्याच्या प्रक्रियेला काय म्हणतात?", opts: ["बेरीज", "वजाबाकी", "गुणाकार", "भागाकार"], ans: "भागाकार" },
-                { q: "२. भाज्य = भाजक x ________ + बाकी", opts: ["भाज्य", "भागाकार", "शेष", "शून्य"], ans: "भागाकार" }
-            ],
-            fill: [
-                { q: "१. 64 ÷ 4 या क्रियेतील भागाकार ________ येतो.", ans: "16" },
-                { q: "२. 360 ÷ 9 ही क्रिया केल्यानंतर येणारी बाकी ________ आहे.", ans: "0" }
-            ],
-            solve: [
-                { q: "१. उदाहरणे सोडवा: 648 ÷ 12 = ?", ans: "54" },
-                { q: "२. उदाहरणे सोडवा: 3647 ला 9 ने भाग द्या.", ans: "भागाकार 405, बाकी 2" }
-            ],
-            long: [
-                { q: "१. एका शिंप्याकडे 18 मीटर शर्टाचे कापड आहे. त्यातून त्याने 9 शर्ट शिवले. तर प्रत्येक शर्ट शिवण्यासाठी लागणारे कापड किती ?", ans: "2 मीटर" }
-            ]
-        },
-        "13": {
-            title: "बौद्धिक अंकगणित",
-            mcq: [
-                { q: "१. 395 ची दशक स्थानापर्यंत अंदाजे किंमत सांगा.", opts: ["300", "400", "350", "390"], ans: "400" },
-                { q: "२. 1275 ची शतक स्थानापर्यंत अंदाजे किंमत सांगा.", opts: ["1300", "1280", "1250", "1000"], ans: "1300" }
-            ],
-            fill: [
-                { q: "१. 583 ची दशसहस्त्र स्थानापर्यंतची अंदाजे किंमत ________ आहे.", ans: "0" },
-                { q: "२. 2837 ची दशक स्थानापर्यंतची अंदाजे किंमत ________ आहे.", ans: "2840" }
-            ],
-            solve: [
-                { q: "१. 2462 आणि 3487 यांच्या बेरजेची दशक स्थानापर्यंत अंदाजे किंमत काढा.", ans: "5950" },
-                { q: "२. 1249 आणि 48 यांच्या गुणाकाराची कमाल स्थानापर्यंत अंदाजे किंमत काढा.", ans: "50000" }
-            ],
-            long: [
-                { q: "१. 86,853 आणि 47,829 यांच्या वजाबाकीची शतक स्थानापर्यंत अंदाजे किंमत काढा.", ans: "39100" }
-            ]
-        },
-        "14": {
-            title: "दशांश अपूर्णांक",
-            mcq: [
-                { q: "१. 1/2 ही संख्या दशांशात लिहा.", opts: ["0.2", "0.5", "1.2", "0.05"], ans: "0.5" },
-                { q: "२. 'शून्य बिंदू एक दोन' हे अंकात लिहा.", opts: ["0.012", "0.21", "0.12", "1.20"], ans: "0.12" }
-            ],
-            fill: [
-                { q: "१. 2 रुपये 15 पैसे दशांशात ________ असे लिहितात.", ans: "2.15" },
-                { q: "२. 15 मीटर 6 सेंटीमीटर दशांशात ________ असे लिहितात.", ans: "15.06" }
-            ],
-            solve: [
-                { q: "१. 2/5 चे दशांशात रूपांतर करा.", ans: "0.4" },
-                { q: "२. 108.06 हे अक्षरात लिहा.", ans: "एकशे आठ बिंदू शून्य सहा" }
-            ],
-            long: [
-                { q: "१. खालील अपूर्णांक दशांशात लिहा: 2/10, 3/10, 12/100", ans: "0.2,  0.3,  0.12" }
-            ]
-        },
-        "15": {
-            title: "आर्थिक व्यवहार (पैसे)",
-            mcq: [
-                { q: "१. 1 रुपये = ________ पैसे.", opts: ["10", "100", "1000", "50"], ans: "100" },
-                { q: "२. 12 चॉकलेटस् ची किंमत 96 रुपये असल्यास एका चॉकलेटची किंमत?", opts: ["6", "7", "8", "9"], ans: "8" }
-            ],
-            fill: [
-                { q: "१. 5.20 रुपये - 2.10 रुपये = ________ रुपये", ans: "3.10" },
-                { q: "२. 26.10 रुपये x 2 = ________ रुपये", ans: "52.20" }
-            ],
-            solve: [
-                { q: "१. 325 पैसे रुपयांमध्ये लिहिल्यास कसे लिहाल?", ans: "3.25 रुपये" },
-                { q: "२. एका पिशवीची किंमत 15.20 रुपये असल्यास अशा 6 पिशव्यांची किंमत किती ?", ans: "91.20 रुपये" }
-            ],
-            long: [
-                { q: "१. विनोद मोलमजुरी करून सात दिवसांमध्ये 9436 रुपये कमावतो. तर त्याचे एका दिवसाचे उत्पन्न किती ?", ans: "1348 रुपये" }
-            ]
-        },
-        "16": {
-            title: "वजन आणि घनफळ",
-            mcq: [
-                { q: "१. 1 किलोग्रॅम = ________ ग्रॅम", opts: ["10", "100", "1000", "10000"], ans: "1000" },
-                { q: "२. 1 लिटर = ________ मिलिलिटर", opts: ["10", "100", "1000", "10000"], ans: "1000" }
-            ],
-            fill: [
-                { q: "१. अर्धा किलोग्रॅम = ________ ग्रॅम.", ans: "500" },
-                { q: "२. 1 क्विंटल = ________ किलोग्रॅम.", ans: "100" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 4 किलोग्रॅम 250 ग्रॅम आणि 12 किलोग्रॅम 355 ग्रॅम.", ans: "16 किलोग्रॅम 605 ग्रॅम" },
-                { q: "२. 4 किलोलीटर द्रवाचे लिटरमध्ये रूपांतर करा.", ans: "4000 लिटर" }
-            ],
-            long: [
-                { q: "१. एका पोत्यात 20 किलोग्रॅम रवा भरलेला आहे. तर 140 किलोग्रॅम रव्यासाठी किती पिशव्या लागतील ?", ans: "7 पिशव्या" }
-            ]
-        },
-        "17": {
-            title: "वेळ",
-            mcq: [
-                { q: "१. एका मिनिटात किती सेकंद असतात ?", opts: ["30", "60", "90", "120"], ans: "60" },
-                { q: "२. एका वर्षात किती महिने असतात?", opts: ["10", "11", "12", "15"], ans: "12" }
-            ],
-            fill: [
-                { q: "१. सकाळी 7 ते दुपारी 2 पर्यंत किती तास असतात ?", ans: "7 तास" },
-                { q: "२. 90 मिनिटे म्हणजे किती तास आणि मिनिटे ?", ans: "1 तास 30 मिनिटे" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 4 तास 40 मिनिटे आणि 6 तास 30 मिनिटे.]]", ans: "11 तास 10 मिनिटे" },
-                { q: "२. 1 तास 40 मिनिटे फक्त सेकंदात मोजा.", ans: "6000 सेकंद" }
-            ],
-            long: [
-                { q: "१. श्याम सकाळी 9:00 वाजता ऑफिसला येतो आणि 8 तास ऑफिसमध्ये काम करतो. तर तो संध्याकाळी किती वाजता ऑफिसमधून निघतो?", ans: "संध्याकाळी 5:00 वाजता" }
-            ]
-        },
-        "18": {
-            title: "सममितीय आकृत्या",
-            mcq: [
-                { q: "१. सममितीय आकृत्यांना काय काढता येतो?", opts: ["त्रिज्या", "सममिती अक्ष", "केंद", "व्यास"], ans: "सममिती अक्ष" },
-                { q: "२. इंग्रजीतील M हे अक्षर सममितीय आहे का?", opts: ["होय", "नाही", "सांगता येत नाही", "कधी कधी"], ans: "होय" }
-            ],
-            fill: [
-                { q: "१. आयताला किती सममिती अक्ष असतात?", ans: "2" },
-                { q: "२. चौरसाला किती सममिती अक्ष असतात?", ans: "4" }
-            ],
-            solve: [
-                { q: "१. 1/2 गोल फिरवील्यानंतर पूर्वीसारख्याच दिसणाऱ्या 2 आकृत्यांची नावे सांगा.", ans: "आयत, वर्तुळ" },
-                { q: "२. कोणतेही २ सममितीय आकारांची उदाहरणे द्या.", ans: "फुलपाखरू, चौरस" }
-            ],
-            long: [
-                { q: "१. इंग्रजीतील कोणत्या मोठ्या अक्षरांना 1/2 वळण दिल्यावर आकार बदलत नाही?", ans: "H, I, O, X" }
-            ]
-        },
-        "19": {
-            title: "त्रिमितीय आकृत्या",
-            mcq: [
-                { q: "१. घनाच्या पृष्ठभागांची संख्या किती असते?", opts: ["4", "6", "8", "12"], ans: "6" },
-                { q: "२. वृत्तचितीच्या पृष्ठांची संख्या किती असते?", opts: ["1", "2", "3", "4"], ans: "3" }
-            ],
-            fill: [
-                { q: "१. घनायताला ________ कडा असतात.", ans: "12" },
-                { q: "२. शंकूच्या शिरोबिंदूंची संख्या ________ आहे.", ans: "1" }
-            ],
-            solve: [
-                { q: "१. घनायताची दोन उदाहरणे द्या.", ans: "वीट, पुस्तक (किंवा पेटी)" },
-                { q: "२. वृत्तचितीची दोन उदाहरणे द्या.", ans: "पाईप, डबा" }
-            ],
-            long: [
-                { q: "१. वृत्तचितीतील समतल आणि वक्राकार पृष्ठभागांची संख्या सांगा.", ans: "2 समतल पृष्ठभाग आणि 1 वक्राकार पृष्ठभाग" }
-            ]
-        },
-        "20": {
-            title: "आकृतीबंध",
-            mcq: [
-                { q: "१. आकृतीबंध पूर्ण करा: 1, 3, 6, 10, ____", opts: ["12", "14", "15", "16"], ans: "15" },
-                { q: "२. वर्ग संख्या आकृतीबंध पूर्ण करा: 1, 4, 9, 16, ____", opts: ["20", "24", "25", "36"], ans: "25" }
-            ],
-            fill: [
-                { q: "१. 30, 35, 40, ________", ans: "45" },
-                { q: "२. 21, 20, 19, ________", ans: "18" }
-            ],
-            solve: [
-                { q: "१. पहिल्या चार त्रिकोणी संख्या लिहा.", ans: "1, 3, 6, 10" },
-                { q: "२. पहिल्या चार वर्ग संख्या लिहा.", ans: "1, 4, 9, 16" }
-            ],
-            long: [
-                { q: "१. खाली दिलेल्या वर्ग संख्यांना क्रमवार विषम संख्यांच्या बेरजेच्या स्वरूपात व्यक्त करा: 4, 9", ans: "4 = 1+3  आणि  9 = 1+3+5" }
-            ]
-        }
-    };
+var SVGS={
+  rectArea:'<svg viewBox="0 0 240 110" width="220" height="100" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="25" width="160" height="60" fill="#dbeafe" stroke="#000" stroke-width="2"/><text x="120" y="19" text-anchor="middle" font-size="13" font-weight="bold">8 cm</text><text x="120" y="102" text-anchor="middle" font-size="13" font-weight="bold">8 cm</text><text x="20" y="59" text-anchor="middle" font-size="13" font-weight="bold">3 cm</text><text x="220" y="59" text-anchor="middle" font-size="13" font-weight="bold">3 cm</text></svg>',
+  triPeri:'<svg viewBox="0 0 210 115" width="195" height="106" xmlns="http://www.w3.org/2000/svg"><polygon points="105,15 35,95 175,95" fill="#fef3c7" stroke="#000" stroke-width="2"/><text x="105" y="11" text-anchor="middle" font-size="12" font-weight="bold">L</text><text x="25" y="102" font-size="12" font-weight="bold">M</text><text x="180" y="102" font-size="12" font-weight="bold">N</text><text x="55" y="54" font-size="12" font-weight="bold">6 cm</text><text x="148" y="54" font-size="12" font-weight="bold">5 cm</text><text x="105" y="111" text-anchor="middle" font-size="12" font-weight="bold">7 cm</text></svg>',
+  circleParts:'<svg viewBox="0 0 190 130" width="175" height="120" xmlns="http://www.w3.org/2000/svg"><circle cx="95" cy="65" r="48" fill="#f0f9ff" stroke="#000" stroke-width="2"/><line x1="47" y1="65" x2="143" y2="65" stroke="#1d4ed8" stroke-width="2"/><line x1="95" y1="65" x2="95" y2="17" stroke="#dc2626" stroke-width="2"/><circle cx="95" cy="65" r="3.5" fill="#000"/><text x="95" y="80" text-anchor="middle" font-size="12" font-weight="bold">M</text><text x="37" y="69" font-size="12" font-weight="bold">P</text><text x="148" y="69" font-size="12" font-weight="bold">Q</text><text x="95" y="13" text-anchor="middle" font-size="12" font-weight="bold">R</text></svg>',
+  frac34:'<svg viewBox="0 0 180 110" width="165" height="100" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="25" width="35" height="55" fill="#60a5fa" stroke="#000" stroke-width="2"/><rect x="55" y="25" width="35" height="55" fill="#60a5fa" stroke="#000" stroke-width="2"/><rect x="90" y="25" width="35" height="55" fill="#60a5fa" stroke="#000" stroke-width="2"/><rect x="125" y="25" width="35" height="55" fill="#fff" stroke="#000" stroke-width="2"/></svg>',
+  beaker:'<svg viewBox="0 0 170 120" width="155" height="110" xmlns="http://www.w3.org/2000/svg"><rect x="45" y="15" width="80" height="90" rx="5" fill="#fff" stroke="#000" stroke-width="2"/><rect x="46" y="60" width="78" height="44" fill="#bae6fd"/><line x1="45" y1="35" x2="62" y2="35" stroke="#000" stroke-width="1.5"/><text x="66" y="39" font-size="11" font-weight="bold">400 ml</text><line x1="45" y1="55" x2="62" y2="55" stroke="#000" stroke-width="1.5"/><text x="66" y="59" font-size="11" font-weight="bold">300 ml</text><line x1="45" y1="75" x2="62" y2="75" stroke="#000" stroke-width="1.5"/><text x="66" y="79" font-size="11" font-weight="bold">200 ml</text><line x1="45" y1="95" x2="62" y2="95" stroke="#000" stroke-width="1.5"/><text x="66" y="99" font-size="11" font-weight="bold">100 ml</text></svg>',
+  clock930:'<svg viewBox="0 0 130 130" width="120" height="120" xmlns="http://www.w3.org/2000/svg"><circle cx="65" cy="65" r="54" fill="#f8fafc" stroke="#000" stroke-width="2.5"/><text x="65" y="24" text-anchor="middle" font-size="12" font-weight="bold">12</text><text x="108" y="69" text-anchor="middle" font-size="12" font-weight="bold">3</text><text x="65" y="114" text-anchor="middle" font-size="12" font-weight="bold">6</text><text x="22" y="69" text-anchor="middle" font-size="12" font-weight="bold">9</text><line x1="65" y1="65" x2="36" y2="55" stroke="#000" stroke-width="3.5" stroke-linecap="round"/><line x1="65" y1="65" x2="65" y2="100" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/><circle cx="65" cy="65" r="3.5" fill="#000"/></svg>',
+  bargraph:'<svg viewBox="0 0 250 130" width="235" height="122" xmlns="http://www.w3.org/2000/svg"><line x1="35" y1="15" x2="35" y2="100" stroke="#000" stroke-width="2"/><line x1="35" y1="100" x2="235" y2="100" stroke="#000" stroke-width="2"/><rect x="52" y="44" width="28" height="56" fill="#2563eb"/><rect x="98" y="36" width="28" height="64" fill="#2563eb"/><rect x="144" y="60" width="28" height="40" fill="#2563eb"/><rect x="190" y="68" width="28" height="32" fill="#2563eb"/><text x="66" y="40" text-anchor="middle" font-size="11" font-weight="bold">7</text><text x="112" y="32" text-anchor="middle" font-size="11" font-weight="bold">8</text><text x="158" y="56" text-anchor="middle" font-size="11" font-weight="bold">5</text><text x="204" y="64" text-anchor="middle" font-size="11" font-weight="bold">4</text><text x="66" y="116" text-anchor="middle" font-size="11" font-weight="bold">पुरी</text><text x="112" y="116" text-anchor="middle" font-size="11" font-weight="bold">चपाती</text><text x="158" y="116" text-anchor="middle" font-size="11" font-weight="bold">इडली</text><text x="204" y="116" text-anchor="middle" font-size="11" font-weight="bold">दोसा</text></svg>',
+  symmetry:'<svg viewBox="0 0 240 90" width="220" height="82" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="50" height="50" fill="#e0f2fe" stroke="#000" stroke-width="2"/><line x1="45" y1="12" x2="45" y2="78" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/><rect x="105" y="25" width="75" height="40" fill="#fef3c7" stroke="#000" stroke-width="2"/><line x1="142" y1="17" x2="142" y2="73" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/><text x="45" y="88" text-anchor="middle" font-size="11" font-weight="bold">चौरस</text><text x="142" y="88" text-anchor="middle" font-size="11" font-weight="bold">आयत</text></svg>',
+  cubeNet:'<svg viewBox="0 0 210 120" width="195" height="112" xmlns="http://www.w3.org/2000/svg"><rect x="25" y="45" width="32" height="32" fill="#dbeafe" stroke="#000" stroke-width="1.8"/><rect x="57" y="45" width="32" height="32" fill="#dbeafe" stroke="#000" stroke-width="1.8"/><rect x="89" y="45" width="32" height="32" fill="#bfdbfe" stroke="#000" stroke-width="1.8"/><rect x="121" y="45" width="32" height="32" fill="#dbeafe" stroke="#000" stroke-width="1.8"/><rect x="89" y="13" width="32" height="32" fill="#dbeafe" stroke="#000" stroke-width="1.8"/><rect x="89" y="77" width="32" height="32" fill="#dbeafe" stroke="#000" stroke-width="1.8"/></svg>'
+};
 
-    function generatePaper() {
-        var school = escapeHtml(document.getElementById("sg5School").value.trim() || "शाळेचे नाव");
-        var chapterId = document.getElementById("sg5Chapter").value;
-        var chapterData = DB[chapterId];
-        
-        var d = new Date();
-        var dateStr = d.toLocaleDateString('mr-IN');
+var DB={
+"1":{
+  sem:"s1", title:"परिमिती आणि साध्या भौमितिक आकृत्यांचे क्षेत्रफळ",
+  mcq:[
+    ["एखाद्या आकृतीच्या सर्व बाजूंची बेरीज म्हणजेच ________.",["क्षेत्रफळ","बाजू","परिमिती","लांबी"],"C) परिमिती"],
+    ["10 सें.मी. लांबी आणि 7 सें.मी. रुंदी असणाऱ्या आयताचे क्षेत्रफळ किती?",["70 चौ.सें.मी.","34 चौ.सें.मी.","100 चौ.सें.मी.","17 चौ.सें.मी."],"A) 70 चौ.सें.मी."],
+    ["4 सें.मी., 5 सें.मी. आणि 3 सें.मी. बाजू असलेल्या त्रिकोणाची परिमिती किती?",["10 सें.मी.","15 सें.मी.","9 सें.मी.","12 सें.मी."],"D) 12 सें.मी."],
+    ["एका चौरसाच्या बाजूची लांबी 20 सें.मी. असेल, तर त्या चौरसाची परिमिती किती?",["20 सें.मी.","80 सें.मी.","400 सें.मी.","100 सें.मी."],"B) 80 सें.मी."],
+    ["8 मीटर बाजू असणाऱ्या चौरसाकृती भिंतीचे क्षेत्रफळ किती?",["16 चौ.मी.","8 चौ.मी.","64 चौ.मी.","32 चौ.मी."],"C) 64 चौ.मी."]
+  ],
+  fill:[
+    ["एखाद्या आकृतीने व्यापलेल्या जागेला ________ म्हणतात.","क्षेत्रफळ"],
+    ["40 मीटर परिमिती असणाऱ्या चौरसाच्या एका बाजूची लांबी ________ मीटर असते.","10"],
+    ["चौरसाची परिमिती = 4 × ________.","बाजू"],
+    ["जर बाजू सें.मी. मध्ये असेल, तर क्षेत्रफळाचे एकक ________ असते.","चौ.सें.मी."]
+  ],
+  tf:[
+    ["आयताचे क्षेत्रफळ = लांबी × रुंदी.","बरोबर"],
+    ["10 मी. बाजू असलेल्या चौरसाकार बागेची परिमिती 100 मी. असते.","चूक"],
+    ["समभुज त्रिकोणाची परिमिती = 3 × बाजू.","बरोबर"]
+  ],
+  match:[[["चौरसाची परिमिती","4 × बाजू"],["आयताची परिमिती","2 × लांबी + 2 × रुंदी"],["आयताचे क्षेत्रफळ","लांबी × रुंदी"],["चौरसाचे क्षेत्रफळ","बाजू × बाजू"]]],
+  m1:[
+    ["परिमिती म्हणजे काय?","एखाद्या बंदिस्त आकृतीच्या सर्व बाजूंच्या लांबीची बेरीज म्हणजे परिमिती होय."],
+    ["18 मी. लांबी व 6 मी. रुंदी असणाऱ्या आयताकार जमिनीची परिमिती काढा.","2(18 + 6) = 48 मी."],
+    ["एका चौरसाची बाजू 6 सें.मी. असल्यास त्याचे क्षेत्रफळ किती?","6 × 6 = 36 चौ.सें.मी."]
+  ],
+  m2:[
+    ["एका चौरसाकृती टेबलची परिमिती 16 फूट आहे, तर त्या टेबलची प्रत्येक बाजू किती फूट लांबीची असेल?","चौरसाची बाजू = परिमिती ÷ 4 = 16 ÷ 4 = 4 फूट."],
+    ["100 मीटर लांबी आणि 30 मीटर रुंदी असणाऱ्या आयताकार जमिनीचे क्षेत्रफळ काढा.","क्षेत्रफळ = लांबी × रुंदी = 100 × 30 = 3000 चौ.मी."],
+    ["नेहा आणि स्नेहा 40 मी. लांबी व 10 मी. रुंदी असणाऱ्या आयताकृती बागेला 2 फेऱ्या मारतात, तर त्या एकूण किती अंतर चालतात?","1 फेरी = 2(40 + 10) = 100 मी. म्हणून 2 फेऱ्या = 100 × 2 = 200 मी."]
+  ],
+  m3:[
+    ["सुमंतला 3 मी. लांबी व 2 मी. रुंदीच्या टेबलाभोवती टेप चिकटवायचा आहे, तर त्याला किती लांबीचा टेप लागेल?","टेबलाची परिमिती = 2(लांबी + रुंदी) = 2(3 + 2) = 2 × 5 = 10 मीटर टेप लागेल."],
+    ["प्रियाकडे 40 सें.मी. लांब व 30 सें.मी. रुंद फोटो आहे. त्याला लाकडी चौकट लावण्यासाठी किती लांबीची पट्टी लागेल?","परिमिती = 2(40 + 30) = 2 × 70 = 140 सें.मी. लाकडी पट्टी लागेल."]
+  ],
+  m4:[
+    ["सुमा आणि उमा 10 मी. लांबी आणि 9 मी. रुंदी असणाऱ्या आयताकृती बागेला 5 फेऱ्या मारतात, तर त्या दररोज किती अंतर चालतात?","बागेची परिमिती (1 फेरी) = 2(10 + 9) = 2 × 19 = 38 मी. एकूण 5 फेऱ्यांचे अंतर = 38 × 5 = 190 मीटर."]
+  ],
+  pic:[
+    ["rectArea","चित्रातील आयताची परिमिती आणि क्षेत्रफळ काढा.","परिमिती = 2(8 + 3) = 22 सें.मी., क्षेत्रफळ = 8 × 3 = 24 चौ.सें.मी."],
+    ["triPeri","चित्रातील त्रिकोण LMN ची परिमिती काढा.","परिमिती = 6 + 5 + 7 = 18 सें.मी."]
+  ]
+},
+"2":{
+  sem:"s1", title:"संख्या",
+  mcq:[
+    ["सर्वात मोठी चार अंकी संख्या कोणती?",["1000","9009","9999","1001"],"C) 9999"],
+    ["5863 च्या मागील संख्या कोणती?",["5862","5864","6862","5860"],"A) 5862"],
+    ["तीन हजार दहा ही संख्या अंकात कशी लिहितात?",["3010","310","300010","4001"],"A) 3010"],
+    ["4378 मधील 3 ची दर्शनी किंमत किती?",["30","300","13","3"],"D) 3"],
+    ["6974 मधील 7 ची स्थानिक किंमत किती?",["7","70","700","7000"],"B) 70"]
+  ],
+  fill:[
+    ["चार अंकी सर्वात लहान संख्या ________ आहे.","1000"],
+    ["3998 आणि 4000 च्या मधील संख्या ________ आहे.","3999"],
+    ["8000 च्या मागील संख्या ________ आहे.","7999"],
+    ["5240, 5250, 5260, ________.","5270"]
+  ],
+  tf:[
+    ["999 च्या पुढील संख्या 1000 आहे.","बरोबर"],
+    ["1694 मध्ये 4 ची स्थानिक व दर्शनी किंमत समान आहे.","बरोबर"],
+    ["नऊ हजार चारशे एक ही संख्या 9410 अशी लिहितात.","चूक"]
+  ],
+  match:[[["सर्वात लहान 4 अंकी संख्या","1000"],["आठ हजार पंधरा","8015"],["5847 मधील 5 ची स्थानिक किंमत","5000"],["2900 च्या मागील संख्या","2899"]]],
+  m1:[
+    ["7305 ही संख्या अक्षरी लिहा.","सात हजार तीनशे पाच."],
+    ["5, 1, 0, 4 हे अंक एकदाच वापरून सर्वात लहान 4 अंकी संख्या तयार करा.","1045."],
+    ["7, 5, 0, 3 हे अंक एकदाच वापरून सर्वात मोठी 4 अंकी संख्या तयार करा.","7530."]
+  ],
+  m2:[
+    ["8351 मधील 3 ची स्थानिक किंमत आणि दर्शनी किंमत यांतील फरक काढा.","3 ची स्थानिक किंमत = 300, दर्शनी किंमत = 3. फरक = 300 - 3 = 297."],
+    ["8549 या संख्येचे स्थानमूल्यावरून विस्तारित रूप लिहा.","8 × 1000 + 5 × 100 + 4 × 10 + 9 × 1 = 8000 + 500 + 40 + 9."],
+    ["खालील संख्या चढत्या क्रमाने लिहा: 2027, 1450, 6520, 3800.","1450, 2027, 3800, 6520."]
+  ],
+  m3:[
+    ["खालील वस्तूंच्या किमती उतरत्या क्रमाने लिहा: टीपॉय ₹1900, डायनिंग टेबल ₹9500, टीव्ही ₹9999, गॅस स्टोव्ह ₹4500.","टीव्ही ₹9999 > डायनिंग टेबल ₹9500 > गॅस स्टोव्ह ₹4500 > टीपॉय ₹1900."],
+    ["विनायककडे ₹2532, सोहमकडे ₹5425 व गणेशकडे ₹4125 आहेत. कोणाकडे सर्वात जास्त व कोणाकडे सर्वात कमी रुपये आहेत?","सर्वात जास्त: सोहमकडे (₹5425), सर्वात कमी: विनायककडे (₹2532)."]
+  ],
+  m4:[
+    ["गीताकडे ₹10 च्या 5 नोटा, ₹100 च्या 6 नोटा, ₹1000 च्या 7 नोटा आणि ₹1 ची 8 नाणी आहेत, तर तिच्याकडे एकूण किती रुपये आहेत?","(7 × 1000) + (6 × 100) + (5 × 10) + (8 × 1) = 7000 + 600 + 50 + 8 = ₹7658."]
+  ]
+},
+"3":{
+  sem:"s1", title:"बेरीज",
+  mcq:[
+    ["4000 + 20 + 900 + 5 = किती?",["4295","4592","4925","5924"],"C) 4925"],
+    ["7200 + 175 = किती?",["8950","7375","7275","7951"],"B) 7375"],
+    ["800 + 30 + 1 + 9000 = किती?",["8319","3819","1839","9831"],"D) 9831"],
+    ["3700 + 4253 = किती?",["7953","3597","4253","3700"],"A) 7953"],
+    ["3005 + 253 + 26 + 1 = किती?",["5642","3285","3385","5897"],"B) 3285"]
+  ],
+  fill:[
+    ["3000 + 2000 = ________.","5000"],
+    ["7200 + 1300 = ________.","8500"],
+    ["5008 + 1001 = ________.","6009"],
+    ["4000 + 2000 + 300 + 5 = ________.","6305"]
+  ],
+  tf:[
+    ["5000 + 3000 = 8000.","बरोबर"],
+    ["5020 + 2060 = 7080.","बरोबर"],
+    ["4005 + 3002 = 7070.","चूक"]
+  ],
+  match:[[["5000 + 3000","8000"],["5002 + 3002","8004"],["5020 + 3020","8040"],["5200 + 3200","8400"]]],
+  m1:[
+    ["बेरीज करा: 7435 + 1244.","8679."],
+    ["बेरीज करा: 3842 + 4035.","7877."],
+    ["बेरीज करा: 2546 + 2546.","5092."]
+  ],
+  m2:[
+    ["बेरीज करा: 4526 + 3243.","7769."],
+    ["बेरीज करा: 3783 + 4764.","8547."],
+    ["स्थानमूल्य तक्त्यात लिहून बेरीज करा: 8946 + 365.","9311."]
+  ],
+  m3:[
+    ["एका बागेत आंब्याची 1234, चिकूची 1546 आणि नारळाची 2346 झाडे आहेत, तर बागेत एकूण किती झाडे आहेत?","1234 + 1546 + 2346 = 5126 झाडे."],
+    ["रीनाने बाजारातून ₹2500 चे तांदूळ, ₹1500 ची डाळ व ₹840 ची साखर विकत आणली, तर तिने एकूण किती रुपये खर्च केले?","2500 + 1500 + 840 = ₹4840."]
+  ],
+  m4:[
+    ["मानसीच्या बँक खात्यात ₹2370, सुरजच्या खात्यात ₹3530, कार्तिकच्या खात्यात ₹1653 आणि मनूच्या खात्यात ₹1500 आहेत. चारही विद्यार्थ्यांच्या खात्यात एकूण किती रक्कम आहे?","2370 + 3530 + 1653 + 1500 = ₹9053."]
+  ]
+},
+"4":{
+  sem:"s1", title:"वजाबाकी",
+  mcq:[
+    ["व्यवकल्‍य – व्यवकलक = ________.",["बेरीज","वजाबाकी (फरक)","गुणाकार","भागाकार"],"B) वजाबाकी (फरक)"],
+    ["9462 - 0 = किती?",["0","9461","1","9462"],"D) 9462"],
+    ["2000 मधून 1 वजा केल्यास मिळणारी संख्या कोणती?",["999","1989","1990","1999"],"D) 1999"],
+    ["जर 2836 - 1329 = 1507, तर 1329 + 1507 = किती?",["2836","1329","1507","5662"],"A) 2836"],
+    ["1000 - 1 = किती?",["999","1989","1990","1999"],"A) 999"]
+  ],
+  fill:[
+    ["3000 - 2000 = ________.","1000"],
+    ["5000 - 4999 = ________.","1"],
+    ["8670 - 8470 = ________.","200"],
+    ["5890 - 4650 = 1240 यामध्ये व्यवकलक = ________.","4650"]
+  ],
+  tf:[
+    ["5566 - 1 = 5565.","बरोबर"],
+    ["व्यवकल्‍य = व्यवकलन + व्यवकलक.","बरोबर"],
+    ["4500 - 3500 = 2000.","चूक"]
+  ],
+  match:[[["1999 - 1","1998"],["4500 - 3500","1000"],["5647 - 3143","2504"],["6827 - 3900","2927"]]],
+  m1:[
+    ["वजाबाकी करा: 9576 - 2345.","7231."],
+    ["वजाबाकी करा: 6907 - 3245.","3662."],
+    ["वजाबाकी करा: 8004 - 3108.","4896."]
+  ],
+  m2:[
+    ["शालेय ग्रंथालयासाठी ₹6000 मंजूर झाले. त्यातून ₹3400 ची पुस्तके खरेदी केली, तर किती रुपये शिल्लक राहिले?","6000 - 3400 = ₹2600 शिल्लक राहिले."],
+    ["एका व्यापाऱ्याकडे 8500 साखरेची पोती होती. त्यापैकी 3450 पोती विकली, तर किती पोती शिल्लक राहिली?","8500 - 3450 = 5050 पोती शिल्लक राहिली."],
+    ["9000 - 5348 ही वजाबाकी सोडवा.","3652."]
+  ],
+  m3:[
+    ["शाळेतील पाण्याची टाकी भरण्यासाठी 2000 लिटर पाणी लागते. सध्या त्यात 1398 लिटर पाणी आहे, तर टाकी भरण्यासाठी अजून किती लिटर पाणी लागेल?","2000 - 1398 = 602 लिटर पाणी लागेल."],
+    ["एका नारळ व्यापाऱ्याकडे 8700 नारळ होते. त्याने 6325 नारळ विकले, तर त्याच्याकडे किती नारळ शिल्लक राहिले?","8700 - 6325 = 2375 नारळ शिल्लक राहिले."]
+  ],
+  m4:[
+    ["5, 2, 7, 4 या अंकांपासून बनणारी सर्वात मोठी आणि सर्वात लहान चार अंकी संख्या लिहा व त्यांमधील फरक काढा.","सर्वात मोठी संख्या = 7542, सर्वात लहान संख्या = 2457. फरक = 7542 - 2457 = 5085."]
+  ]
+},
+"5":{
+  sem:"s1", title:"गुणाकार",
+  mcq:[
+    ["कोणत्याही संख्येला शून्याने गुणल्यास उत्तर ________ येते.",["एक","शून्य","तीच संख्या","दहा"],"B) शून्य"],
+    ["गुणाकार म्हणजे एकाच संख्येची पुनरावर्तीत ________ होय.",["भागाकार","गुणाकार","बेरीज","वजाबाकी"],"C) बेरीज"],
+    ["9 आणि 1000 यांचा गुणाकार किती?",["9","9000","900","90"],"B) 9000"],
+    ["एका अंड्याची किंमत ₹6 असेल, तर एक डझन (12) अंड्यांची किंमत किती?",["₹72","₹62","₹82","₹92"],"A) ₹72"],
+    ["24 × 200 = किती?",["2400","4800","2000","2420"],"B) 4800"]
+  ],
+  fill:[
+    ["65 × ________ = 65.","1"],
+    ["45 × 0 = ________.","0"],
+    ["26 × 42 = 42 × ________.","26"],
+    ["24 × 10 = ________.","240"]
+  ],
+  tf:[
+    ["कोणत्याही संख्येला 1 ने गुणल्यास गुणाकार तीच संख्या येते.","बरोबर"],
+    ["6 × 8 = 48 यामध्ये 6 हा गुण्य आहे.","बरोबर"],
+    ["1560 × 0 = 1560.","चूक"]
+  ],
+  match:[[["2 + 2 + 2 + 2","2 × 4"],["7 + 7 + 7","7 × 3"],["9 + 9 + 9 + 9 + 9","9 × 5"],["12 + 12","12 × 2"]]],
+  m1:[
+    ["गुणाकार करा: 31 × 4.","124."],
+    ["एका छत्रीची किंमत ₹400 असेल, तर 10 छत्र्यांची किंमत किती?","400 × 10 = ₹4000."],
+    ["एका पेटीत 100 आंबे मावतात, तर 15 पेट्यांत किती आंबे मावतील?","100 × 15 = 1500 आंबे."]
+  ],
+  m2:[
+    ["एक मीटर कापडाची किंमत ₹52 आहे, तर 3 मीटर कापडाची किंमत किती होईल?","52 × 3 = ₹156."],
+    ["एक मुलगा दरमहा ₹35 वाचवतो, तर एका वर्षात (12 महिने) त्याची किती बचत होईल?","35 × 12 = ₹420."],
+    ["गुणाकार करा: 395 × 24.","9480."]
+  ],
+  m3:[
+    ["कुसुम फुलांचा व्यापार करून दररोज ₹675 नफा मिळवते, तर एका आठवड्यात तिला किती नफा मिळेल?","675 × 7 = ₹4725."],
+    ["एक ट्रक सफरचंदाच्या 240 पेट्या वाहून नेतो, तर 18 ट्रक किती पेट्या वाहून नेतील?","240 × 18 = 4320 पेट्या."]
+  ],
+  m4:[
+    ["गीता एका महिन्याला 200 बाहुल्या तयार करते, तर 3 वर्षांमध्ये ती एकूण किती बाहुल्या तयार करेल?","1 वर्ष = 12 महिने, म्हणून 3 वर्षे = 36 महिने. एकूण बाहुल्या = 200 × 36 = 7200 बाहुल्या."]
+  ]
+},
+"6":{
+  sem:"s1", title:"भागाकार",
+  mcq:[
+    ["वस्तूंचे समान भाग करण्याची पद्धत म्हणजे ________.",["बेरीज","वजाबाकी","गुणाकार","भागाकार"],"D) भागाकार"],
+    ["48 ÷ 8 = 6 यामधील भाज्य संख्या कोणती?",["48","8","6","0"],"A) 48"],
+    ["भागाकार म्हणजे पुनरावर्तीत ________ होय.",["बेरीज","गुणाकार","वजाबाकी","भागाकार"],"C) वजाबाकी"],
+    ["510 ÷ 5 = किती?",["104","12","102","120"],"C) 102"],
+    ["भागाकारामध्ये बाकी ही भाजकापेक्षा नेहमी ________ असते.",["मोठी","लहान","समान","दुप्पट"],"B) लहान"]
+  ],
+  fill:[
+    ["भाज्य = (________ × भाजक) + बाकी.","भागलब्ध"],
+    ["भागाकाराची विरुद्ध क्रिया ________ ही आहे.","गुणाकार"],
+    ["72 ÷ 8 = ________.","9"],
+    ["56 ÷ 8 = ________.","7"]
+  ],
+  tf:[
+    ["20 ÷ 10 = 2 यामध्ये 10 ला भाजक म्हणतात.","बरोबर"],
+    ["26 ÷ 2 = 13.","बरोबर"],
+    ["24 ला 8 ने नि:शेष भाग जात नाही.","चूक"]
+  ],
+  match:[[["40 ÷ 8","5"],["56 ÷ 8","7"],["72 ÷ 8","9"],["210 ÷ 2","105"]]],
+  m1:[
+    ["भाज्य म्हणजे काय?","ज्या संख्येला भागायचे असते त्या संख्येला भाज्य म्हणतात."],
+    ["प्रद्युम्नकडे 16 चेंडू आहेत. त्याने 4 मित्रांत समान वाटले, तर प्रत्येकाला किती चेंडू मिळतील?","16 ÷ 4 = 4 चेंडू."],
+    ["7 × 3 = 21 साठी भागाकाराची दोन रूपे लिहा.","21 ÷ 3 = 7 आणि 21 ÷ 7 = 3."]
+  ],
+  m2:[
+    ["एका बाकावर 4 विद्यार्थी बसतात, तर 72 विद्यार्थ्यांना बसण्यासाठी किती बाक लागतील?","72 ÷ 4 = 18 बाक लागतील."],
+    ["पाच शाळांमध्ये 2550 पुस्तके समान वाटायची आहेत, तर प्रत्येक शाळेला किती पुस्तके मिळतील?","2550 ÷ 5 = 510 पुस्तके."],
+    ["49 ला 8 ने भागा व भागलब्ध आणि बाकी लिहा.","भागलब्ध = 6, बाकी = 1."]
+  ],
+  m3:[
+    ["एका कामगाराला आठवड्याला ₹3430 पगार मिळतो, तर त्याची रोजची कमाई किती?","3430 ÷ 7 = ₹490."],
+    ["एक बेकर 792 कपकेक 6 बॉक्समध्ये समान ठेवतो, तर एका बॉक्समध्ये किती कपकेक राहतील?","792 ÷ 6 = 132 कपकेक."]
+  ],
+  m4:[
+    ["सात किलो तांदळाची किंमत ₹1029 असेल, तर 25 किलो तांदळाची किंमत किती होईल?","1 किलो तांदळाची किंमत = 1029 ÷ 7 = ₹147. म्हणून 25 किलो तांदळाची किंमत = 147 × 25 = ₹3675."]
+  ]
+},
+"7":{
+  sem:"s1", title:"वर्तुळ",
+  mcq:[
+    ["एका वर्तुळामध्ये किती वर्तुळकेंद्रे असतात?",["3","1","4","2"],"B) 1"],
+    ["वर्तुळातील व्यास हा त्रिज्येच्या ________ असतो.",["अर्धा","दुप्पट","चारपट","तिप्पट"],"B) दुप्पट"],
+    ["वर्तुळाला दोन समान भागांत विभागणारा भाग कोणता?",["त्रिज्या","वर्तुळकेंद्र","परीघ","व्यास"],"D) व्यास"],
+    ["वर्तुळाची त्रिज्या 5 सें.मी. असल्यास त्याचा व्यास किती?",["25 सें.मी.","15 सें.मी.","10 सें.मी.","2.5 सें.मी."],"C) 10 सें.मी."],
+    ["वर्तुळकेंद्र आणि वर्तुळावरील बिंदू यांमधील अंतर म्हणजेच ________.",["परीघ","व्यास","त्रिज्या","जीवा"],"C) त्रिज्या"]
+  ],
+  fill:[
+    ["वर्तुळ रचण्यासाठी वापरले जाणारे भौमितिक साहित्य ________ आहे.","कंपास (कैवार)"],
+    ["एका वर्तुळाची त्रिज्या 4 सें.मी. असेल, तर त्याचा व्यास ________ सें.मी. असतो.","8"],
+    ["वर्तुळाच्या परिघावरील सर्व बिंदू वर्तुळकेंद्रापासून ________ अंतरावर असतात.","समान"],
+    ["वर्तुळातील त्रिज्या ही व्यासाच्या ________ असते.","निम्मी (अर्धी)"]
+  ],
+  tf:[
+    ["वर्तुळातील सर्व त्रिज्या समान लांबीच्या असतात.","बरोबर"],
+    ["एका वर्तुळामध्ये असंख्य वर्तुळकेंद्रे असतात.","चूक"],
+    ["व्यास वर्तुळाचे समान दोन भाग करतो.","बरोबर"]
+  ],
+  match:[[["कंपास","वर्तुळ रचण्याचे साधन"],["वर्तुळकेंद्र","वर्तुळातील स्थिर बिंदू"],["त्रिज्या","व्यासाच्या निम्मी"],["व्यास","त्रिज्येच्या दुप्पट"]]],
+  m1:[
+    ["तुमच्या सभोवतालच्या कोणत्याही दोन वर्तुळाकार वस्तूंची नावे लिहा.","बांगडी, नाणे, चाक, घड्याळ (कोणत्याही दोन)."],
+    ["वर्तुळकेंद्र म्हणजे काय?","वर्तुळातील ज्या स्थिर बिंदूपासून परिघावरील सर्व बिंदू समान अंतरावर असतात त्याला वर्तुळकेंद्र म्हणतात."],
+    ["व्यास 12 सें.मी. असलेल्या वर्तुळाची त्रिज्या किती?","12 ÷ 2 = 6 सें.मी."]
+  ],
+  m2:[
+    ["त्रिज्या आणि व्यास यांमधील फरक लिहा.","त्रिज्या वर्तुळकेंद्रापासून परिघापर्यंत असते (व्यासाच्या अर्धी), तर व्यास वर्तुळकेंद्रातून जाऊन परिघावरील दोन बिंदू जोडतो (त्रिज्येच्या दुप्पट)."],
+    ["6 सें.मी. त्रिज्या असणाऱ्या वर्तुळाचा व्यास किती सें.मी. असतो? सूत्र लिहून काढा.","व्यास = 2 × त्रिज्या = 2 × 6 = 12 सें.मी."],
+    ["सभोवताली आढळणाऱ्या चार वर्तुळाकार वस्तूंची यादी करा.","बांगडी, ₹2 चे नाणे, सायकलचे चाक, ताटली."]
+  ],
+  m3:[
+    ["कंपासच्या साहाय्याने 3 सें.मी. त्रिज्येचे वर्तुळ रचा आणि त्याचे वर्तुळकेंद्र व त्रिज्या दर्शवा.","पट्टीवर कंपासचे 3 सें.मी. अंतर घेऊन वर्तुळ काढावे; केंद्र O व त्रिज्या OA = 3 सें.मी. दाखवावी."],
+    ["वर्तुळाचे कोणतेही तीन गुणधर्म लिहा.","1) वर्तुळाला एकच केंद्र असते. 2) सर्व त्रिज्या समान असतात. 3) व्यास वर्तुळाचे दोन समान भाग करतो."]
+  ],
+  m4:[
+    ["4 सें.मी. त्रिज्येचे वर्तुळ रचून वर्तुळकेंद्र (O), त्रिज्या (OM), व्यास (LN) दर्शवा व व्यासाची लांबी किती ते लिहा.","4 सें.मी. त्रिज्येचे वर्तुळ काढून केंद्र O, त्रिज्या OM = 4 सें.मी. व व्यास LN = 2 × 4 = 8 सें.मी. दर्शवावा."]
+  ],
+  pic:[["circleParts","दिलेल्या वर्तुळाचे निरीक्षण करून वर्तुळकेंद्र, व्यास आणि तीन त्रिज्यांची नावे लिहा.","वर्तुळकेंद्र = M; व्यास = PQ; त्रिज्या = MP, MQ, MR."]]
+},
+"8":{
+  sem:"s1", title:"बौद्धिक अंकगणित",
+  mcq:[
+    ["625 × 1 = किती?",["625","0","1","620"],"A) 625"],
+    ["400 × 100 चा गुणाकार किती?",["400","4000","40,000","500"],"C) 40,000"],
+    ["50 मध्ये 60 मिळविल्यास किती येतील?",["100","110","120","90"],"B) 110"],
+    ["राजूजवळ ₹500 आहेत. त्याने ₹200 ची पुस्तके घेतली, तर त्याच्याजवळ किती रुपये उरले?",["₹400","₹300","₹100","₹200"],"B) ₹300"],
+    ["एका नारळ बागेत आडव्या ओळीत 40 व उभ्या ओळीत 8 झाडे आहेत, तर एकूण झाडे किती?",["320","32","48","840"],"A) 320"]
+  ],
+  fill:[
+    ["________ × 6 = 600.","100"],
+    ["900 - 100 = ________.","800"],
+    ["एका साडीची किंमत ₹200 आहे, तर दोन साड्यांची किंमत ₹________.","400"],
+    ["600 × 3 = ________.","1800"]
+  ],
+  tf:[
+    ["7 दशकामध्ये 7 सुटे मिळवल्यास 77 मिळतात.","बरोबर"],
+    ["300 मधून 200 वजा केल्यास 100 उरतात.","बरोबर"],
+    ["100 + 100 + 100 = 400.","चूक"]
+  ],
+  match:[[["40 + 30","70"],["800 - 200","600"],["30 × 20","600"],["100 × 3","300"]]],
+  m1:[
+    ["गणेशकडे 65 आंबे व प्रार्थनाकडे 45 आंबे आहेत, तर एकूण किती आंबे आहेत?","65 + 45 = 110 आंबे."],
+    ["1 किलो काकडी ₹40 व 1 किलो गाजर ₹50 असल्यास एकूण रक्कम किती?","40 + 50 = ₹90."],
+    ["30 × 5 + 5 × 5 = किती?","150 + 25 = 175."]
+  ],
+  m2:[
+    ["एका रेल्वे डब्याला 8 चाके आहेत, तर अशा 15 डब्यांना एकूण किती चाके होतील?","15 × 8 = 120 चाके."],
+    ["जया दरमहा ₹8000 कमावते व ₹7000 खर्च करते, तर तिच्याकडे किती रुपये शिल्लक राहतात?","8000 - 7000 = ₹1000."],
+    ["दयानंदकडे 12 बॉक्स असून प्रत्येक बॉक्समध्ये 25 वह्या आहेत, तर एकूण किती वह्या आहेत?","12 × 25 = 300 वह्या."]
+  ],
+  m3:[
+    ["रंगप्पाने घरात 40 गाई, 20 मेंढ्या आणि 30 डुकरे पाळली, तर त्याने एकूण किती जनावरे पाळली?","40 + 20 + 30 = 90 जनावरे."],
+    ["लक्ष्मणने 10 किग्रॅ साखर, 7 किग्रॅ डाळ, 5 किग्रॅ हरभरे, 4 किग्रॅ चहा पावडर व 2 किग्रॅ पीठ घेतले. एकूण वजन किती?","10 + 7 + 5 + 4 + 2 = 28 किग्रॅ."]
+  ],
+  m4:[
+    ["खालील तोंडी गणिते सोडवा: (1) 300 × 20, (2) 100 × 10, (3) 600 + 800, (4) 400 नारळांपैकी 200 विकल्यास उरलेले नारळ.","(1) 6000, (2) 1000, (3) 1400, (4) 200 नारळ."]
+  ]
+},
+"9":{
+  sem:"s1", title:"अपूर्णांक, दशांश संख्या",
+  mcq:[
+    ["5/6 या अपूर्णांकातील छेद सुचविणारा अंक कोणता?",["6","8","5","4"],"A) 6"],
+    ["3/8 या अपूर्णांकातील अंश सुचविणारा अंक कोणता?",["6","8","3","4"],"C) 3"],
+    ["शून्य बिंदू शून्य पाच हे दशांश अपूर्णांकात कसे लिहितात?",["0.005","0.05","0.5","0.50"],"B) 0.05"],
+    ["0.3 चे अपूर्णांकी रूप कोणते?",["10/3","3/10","03/100","30/10"],"B) 3/10"],
+    ["0.35 मध्ये 3 चे स्थान कोणते आहे?",["सुटे","दशक","दशांश","शतांश"],"C) दशांश"]
+  ],
+  fill:[
+    ["2/100 चे दशांश रूप ________ आहे.","0.02"],
+    ["1/10 हे दशांश अपूर्णांकात ________ असे लिहितात.","0.1"],
+    ["अंश 8 आणि छेद 9 असणारा अपूर्णांक ________ आहे.","8/9"],
+    ["1/5 = ________ / 10.","2"]
+  ],
+  tf:[
+    ["2/3 आणि 4/6 हे समान अपूर्णांक आहेत.","बरोबर"],
+    ["0.21 हे 'शून्य बिंदू दोन एक' असे वाचतात.","बरोबर"],
+    ["3/4 या अपूर्णांकात 4 हा अंश आहे.","चूक"]
+  ],
+  match:[[["दोन पंचमांश","2/5"],["एक तृतीयांश","1/3"],["तीन चतुर्थांश","3/4"],["शून्य बिंदू शून्य सात","0.07"]]],
+  m1:[
+    ["5/10 हा अपूर्णांक दशांश रूपात लिहा.","0.5."],
+    ["7/8 मधील अंश व छेद लिहा.","अंश = 7, छेद = 8."],
+    ["0.15 ही दशांश संख्या अक्षरी लिहा.","शून्य बिंदू एक पाच."]
+  ],
+  m2:[
+    ["अपूर्णांकातील अंश आणि छेद काय दर्शवतात?","छेद एका पूर्ण वस्तूचे केलेले एकूण समान भाग दर्शवतो, तर अंश त्यातील निवडलेले भाग दर्शवतो."],
+    ["1/4 या अपूर्णांकाचे कोणतेही दोन समान अपूर्णांक लिहा.","2/8, 3/12."],
+    ["दशांश अपूर्णांकाचा उपयोग आपण कोठे कोठे करतो?","पैसे, लांबी, वजन व अंतर यांच्या मापनात दशांश अपूर्णांकाचा उपयोग करतो."]
+  ],
+  m3:[
+    ["खालील संख्या अंकात लिहा: (1) शून्य बिंदू तीन, (2) शून्य बिंदू शून्य चार, (3) शून्य बिंदू शून्य सात.","(1) 0.3, (2) 0.04, (3) 0.07."],
+    ["लताकडे एका मोसंबीचे 4 समान भाग करून 1 भाग बहिणीला दिला, तर बहिणीला दिलेला व तिच्याजवळ उरलेला भाग अपूर्णांकात लिहा.","बहिणीला दिलेला भाग = 1/4 (एक चतुर्थांश), उरलेला भाग = 3/4 (तीन चतुर्थांश)."]
+  ],
+  m4:[
+    ["राजूने आपल्या जवळील 15 बिस्किटांपैकी 6 बिस्किटे रामला दिली, तर रामला दिलेली बिस्किटे व राजूकडे उरलेली बिस्किटे अपूर्णांकात लिहा व प्रत्येकाचा अंश व छेद दाखवा.","रामला दिलेली = 6/15 (अंश = 6, छेद = 15); राजूकडे उरलेली = 9/15 (अंश = 9, छेद = 15)."]
+  ],
+  pic:[["frac34","चित्रातील एकूण समान भाग, रंगवलेला भाग आणि रंगवलेल्या भागाचा अपूर्णांक लिहा.","समान भाग = 4, रंगवलेले भाग = 3, अपूर्णांक = 3/4 (तीन चतुर्थांश)."]]
+},
+"10":{
+  sem:"s2", title:"आर्थिक बेरीज आणि वजाबाकी",
+  mcq:[
+    ["1 रुपयाचे किती पैसे होतात?",["10","100","1000","20"],"B) 100"],
+    ["₹6.25 चे पैशांमध्ये रूपांतर केल्यास किती पैसे होतात?",["6 पैसे","625 पैसे","600 पैसे","66 पैसे"],"B) 625 पैसे"],
+    ["2000 पैसे म्हणजे किती रुपये?",["₹2","₹20","₹200","₹10"],"B) ₹20"],
+    ["एका वस्तूची किंमत माहीत असताना अनेक वस्तूंची किंमत काढण्यासाठी कोणती क्रिया करतात?",["बेरीज","गुणाकार","भागाकार","वजाबाकी"],"B) गुणाकार"],
+    ["50 पैसे + 50 पैसे = किती पैसे?",["10","50","100","20"],"C) 100"]
+  ],
+  fill:[
+    ["पैशाचे रुपयांत रूपांतर करताना पैशाला ________ ने भागावे.","100"],
+    ["7 रुपये = ________ पैसे.","700"],
+    ["अनेक वस्तूंची किंमत माहीत असताना एका वस्तूची किंमत काढण्यास ________ क्रिया करतात.","भागाकार"],
+    ["₹20 - ₹17 = ₹________.","3"]
+  ],
+  tf:[
+    ["रुपयाचे पैशात रूपांतर करताना 100 ने गुणावे लागते.","बरोबर"],
+    ["शिल्लक पैसे शोधण्यासाठी वजाबाकीची क्रिया करतात.","बरोबर"],
+    ["500 पैसे म्हणजे ₹50 होतात.","चूक"]
+  ],
+  match:[[["15 रुपये","1500 पैसे"],["500 पैसे","5 रुपये"],["₹4 + ₹5.25","₹9.25"],["₹1 + ₹7 + ₹4","₹12"]]],
+  m1:[
+    ["पावती (रसीद) म्हणजे काय?","दुकानातून खरेदी केलेल्या वस्तूंच्या किमतीचे व एकूण रकमेचे विवरण देणारी यादी म्हणजे पावती होय."],
+    ["बेरीज करा: ₹12 + ₹9.75.","₹21.75."],
+    ["चार पेनची किंमत ₹40 आहे, तर एका पेनची किंमत किती?","40 ÷ 4 = ₹10."]
+  ],
+  m2:[
+    ["प्रियाने ₹9.75 ची वही आणि ₹5.50 ची पेन्सिल खरेदी केली, तर तिने दुकानदाराला एकूण किती रुपये द्यावेत?","9.75 + 5.50 = ₹15.25."],
+    ["महेशकडे ₹100 होते. त्याने ₹50.50 चे घड्याळ घेतले, तर त्याच्याकडे किती रुपये शिल्लक राहिले?","100.00 - 50.50 = ₹49.50."],
+    ["वजाबाकी करा: ₹76.25 - ₹44.50.","₹31.75."]
+  ],
+  m3:[
+    ["थॉमसने ₹47.50 चे गणित पुस्तक, ₹35.25 चे विज्ञान पुस्तक व ₹18 ची वही घेतली, तर त्याला एकूण किती रुपये द्यावे लागतील?","47.50 + 35.25 + 18.00 = ₹100.75."],
+    ["स्वयंपाक तेलाच्या एका पाकिटाची किंमत ₹82.50 आहे, तर अशा 5 पाकिटांची किंमत किती होईल?","82.50 × 5 = ₹412.50."]
+  ],
+  m4:[
+    ["एका व्यक्तीला आहारासाठी दररोज ₹95.50 खर्च येतो, तर एका आठवड्याचा (7 दिवसांचा) खर्च किती होईल? तसेच ₹23.75 किमतीच्या 5 पुस्तकांची किंमत काढा.","आठवड्याचा खर्च = 95.50 × 7 = ₹668.50; 5 पुस्तकांची किंमत = 23.75 × 5 = ₹118.75."]
+  ]
+},
+"11":{
+  sem:"s2", title:"लांबीचे मापन",
+  mcq:[
+    ["1 मीटर म्हणजे किती सेंटीमीटर?",["10","200","100","150"],"C) 100"],
+    ["9 मीटर म्हणजे किती सेंटीमीटर?",["90","9000","9","900"],"D) 900"],
+    ["3000 सेंटीमीटर बरोबर किती मीटर?",["100","30","300","39"],"B) 30"],
+    ["एका गावापासून दुसऱ्या गावापर्यंतचे अंतर कोणत्या एककात मोजतात?",["मीटर","सेंटीमीटर","उंची","किलोमीटर"],"D) किलोमीटर"],
+    ["3/4 मीटर म्हणजे किती सेंटीमीटर?",["25","50","75","750"],"C) 75"]
+  ],
+  fill:[
+    ["मीटरचे सेंटीमीटरमध्ये रूपांतर करताना 100 ने ________.","गुणावे"],
+    ["1/2 (अर्धा) मीटर = ________ सें.मी.","50"],
+    ["1 किलोमीटर = ________ मीटर.","1000"],
+    ["1/4 किलोमीटर = ________ मीटर.","250"]
+  ],
+  tf:[
+    ["5 किलोमीटर = 5000 मीटर.","बरोबर"],
+    ["8 मीटर = 800 सें.मी.","बरोबर"],
+    ["20 मीटर = 1000 सें.मी.","चूक"]
+  ],
+  match:[[["4 मीटर","400 सें.मी."],["7 मी. 20 सें.मी.","720 सें.मी."],["1/4 मीटर","25 सें.मी."],["3/4 कि.मी.","750 मीटर"]]],
+  m1:[
+    ["950 सेंटीमीटरचे मीटर व सेंटीमीटरमध्ये रूपांतर करा.","9 मीटर 50 सेंटीमीटर."],
+    ["92 सें.मी. आणि 88 सें.मी. यांतील फरक किती?","92 - 88 = 4 सें.मी."],
+    ["12 मीटरचे सेंटीमीटरमध्ये रूपांतर करा.","12 × 100 = 1200 सें.मी."]
+  ],
+  m2:[
+    ["बेरीज करा: 25 मी. 46 सें.मी. + 5 मी. 28 सें.मी.","30 मी. 74 सें.मी."],
+    ["वजाबाकी करा: 365 मी. 86 सें.मी. - 224 मी. 75 सें.मी.","141 मी. 11 सें.मी."],
+    ["राजेशकडे 217 मी. 70 सें.मी. तार होती. त्यापैकी 190 मी. 40 सें.मी. वापरली, तर किती तार शिल्लक राहिली?","27 मी. 30 सें.मी."]
+  ],
+  m3:[
+    ["एका दुकानदाराने सकाळी 50 मी. 20 सें.मी., दुपारी 60 मी. 40 सें.मी. व संध्याकाळी 5 मी. 30 सें.मी. दोरा विकला, तर एकूण किती दोरा विकला?","115 मी. 90 सें.मी."],
+    ["एका कापडविक्रेत्याने 70 मी. 25 सें.मी. शर्टाचे व 50 मी. 90 सें.मी. पॅन्टचे कापड घेतले, तर एकूण किती कापड खरेदी केले?","121 मी. 15 सें.मी."]
+  ],
+  m4:[
+    ["मालवाहू आगगाडीची लांबी 343 मी. 60 सें.मी. असून प्रवासी आगगाडीची लांबी 209 मी. 57 सें.मी. आहे. कोणत्या गाडीची लांबी जास्त आहे व कितीने जास्त आहे?","मालवाहू आगगाडीची लांबी जास्त आहे. फरक = 343 मी. 60 सें.मी. - 209 मी. 57 सें.मी. = 134 मी. 03 सें.मी."]
+  ]
+},
+"12":{
+  sem:"s2", title:"वजनाचे मापन",
+  mcq:[
+    ["खालीलपैकी कोणती वस्तू ग्रॅममध्ये मोजतात?",["ऊस","तांदूळ पोते","सोने","दूध"],"C) सोने"],
+    ["12 कि.ग्रॅ. साखरेमधील 8 कि.ग्रॅ. साखर वापरल्यास किती शिल्लक राहील?",["7 कि.ग्रॅ.","5 कि.ग्रॅ.","4 कि.ग्रॅ.","6 कि.ग्रॅ."],"C) 4 कि.ग्रॅ."],
+    ["वजन करण्याचा प्रसंग प्रामुख्याने कोठे आढळतो?",["दूध डेअरी","कापड दुकान","किराणा दुकान","पुस्तक दुकान"],"C) किराणा दुकान"],
+    ["1 किलोग्रॅम म्हणजे किती ग्रॅम?",["100 ग्रॅम","500 ग्रॅम","1000 ग्रॅम","250 ग्रॅम"],"C) 1000 ग्रॅम"],
+    ["पाऊण किलोग्रॅम म्हणजे किती ग्रॅम?",["250 ग्रॅम","500 ग्रॅम","750 ग्रॅम","1000 ग्रॅम"],"C) 750 ग्रॅम"]
+  ],
+  fill:[
+    ["5000 ग्रॅम = ________ किलोग्रॅम.","5"],
+    ["3 किलोग्रॅम 600 ग्रॅम = ________ ग्रॅम.","3600"],
+    ["अर्धा किलोग्रॅम = ________ ग्रॅम.","500"],
+    ["पाव किलोग्रॅम = ________ ग्रॅम.","250"]
+  ],
+  tf:[
+    ["वजन करण्यासाठी तराजू किंवा वजनकाट्याचा वापर करतात.","बरोबर"],
+    ["8 किलोग्रॅम = 8000 ग्रॅम.","बरोबर"],
+    ["500 ग्रॅ. + 200 ग्रॅ. + 50 ग्रॅ. = 850 ग्रॅम.","चूक"]
+  ],
+  match:[[["1 किलोग्रॅम","1000 ग्रॅम"],["अर्धा किलोग्रॅम","500 ग्रॅम"],["पाव किलोग्रॅम","250 ग्रॅम"],["6 किलो 650 ग्रॅम","6650 ग्रॅम"]]],
+  m1:[
+    ["ग्रॅममध्ये वजन केल्या जाणाऱ्या कोणत्याही दोन वस्तूंची नावे लिहा.","सोने, वेलदोडे (किंवा मसाले)."],
+    ["किलोग्रॅममध्ये वजन केल्या जाणाऱ्या कोणत्याही दोन वस्तूंची नावे लिहा.","तांदूळ, साखर, डाळी."],
+    ["13 कि.ग्रॅ. चे ग्रॅममध्ये रूपांतर करा.","13000 ग्रॅम."]
+  ],
+  m2:[
+    ["बेरीज करा: 45 किलो 117 ग्रॅम + 68 किलो 256 ग्रॅम.","113 किलो 373 ग्रॅम."],
+    ["वजाबाकी करा: 386 किलो 118 ग्रॅम - 198 किलो 118 ग्रॅम.","188 किलोग्रॅम."],
+    ["नरेंद्रने 30 कि.ग्रॅ. तांदूळ घेतला व त्यातील 19 कि.ग्रॅ. वापरला, तर किती तांदूळ शिल्लक राहिला?","30 - 19 = 11 कि.ग्रॅ."]
+  ],
+  m3:[
+    ["महेशने समारंभासाठी 12 कि.ग्रॅ. जिलेबी, 18 कि.ग्रॅ. मैसूर पाक आणि 16 कि.ग्रॅ. लाडू आणले, तर त्याने एकूण किती किलो गोड पदार्थ आणले?","12 + 18 + 16 = 46 कि.ग्रॅ."],
+    ["आनंदचे वजन 30 कि. 750 ग्रॅम व सुरेशचे वजन 28 कि. 250 ग्रॅम आहे. कोणाचे वजन जास्त व कितीने जास्त आहे?","आनंदचे वजन जास्त आहे; 30 कि. 750 ग्रॅ. - 28 कि. 250 ग्रॅ. = 2 कि. 500 ग्रॅ. जास्त."]
+  ],
+  m4:[
+    ["एका फूल विक्रेत्याकडे 7 कि.ग्रॅ. 300 ग्रॅम जाई, 5 कि.ग्रॅ. 450 ग्रॅम गुलाब आणि 10 कि.ग्रॅ. चाफ्याची फुले आहेत, तर त्याच्याकडे एकूण किती वजनाची फुले आहेत?","7 कि. 300 ग्रॅ. + 5 कि. 450 ग्रॅ. + 10 कि. 000 ग्रॅ. = 22 कि.ग्रॅ. 750 ग्रॅम."]
+  ]
+},
+"13":{
+  sem:"s2", title:"घनफळाचे मापन (आकारमापन)",
+  mcq:[
+    ["द्रव पदार्थ मोजण्याचे आदर्श परिमाण कोणते?",["लिटर","मीटर","सेंटीमीटर","ग्रॅम"],"A) लिटर"],
+    ["1 लिटर म्हणजे किती मिलीलिटर?",["500 मिली","1000 मिली","750 मिली","250 मिली"],"B) 1000 मिली"],
+    ["2 लि. 300 मिली + 1 लि. 200 मिली = किती?",["3 लि. 500 मिली","1 लि. 500 मिली","3 लि. 400 मिली","2 लि. 500 मिली"],"A) 3 लि. 500 मिली"],
+    ["1 लि. दूध देण्यासाठी 200 मिलीचे मोजमाप किती वेळा वापरावे लागेल?",["5 वेळा","4 वेळा","3 वेळा","6 वेळा"],"A) 5 वेळा"],
+    ["200 लिटर क्षमतेच्या 3 ड्रममध्ये एकूण किती तेल साठवता येईल?",["600 लि.","700 लि.","500 लि.","400 लि."],"A) 600 लि."]
+  ],
+  fill:[
+    ["1 लि. 500 मिली = ________ मिलीलिटर.","1500"],
+    ["7250 मिलीलिटर = 7 लिटर + ________ मिलीलिटर.","250"],
+    ["बाटलीतील औषध ________ या परिमाणात मोजतात.","मिलीलिटर"],
+    ["बादलीतील पाणी ________ या परिमाणात मोजतात.","लिटर"]
+  ],
+  tf:[
+    ["अर्ध्या लिटरच्या 3 पिशव्या म्हणजे 1500 मिलीलिटर होतात.","बरोबर"],
+    ["थोड्या प्रमाणातील द्रव मोजण्यासाठी मिलीलिटर वापरतात.","बरोबर"],
+    ["6 लिटर = 600 मिलीलिटर.","चूक"]
+  ],
+  match:[[["1000 मिली","1 लिटर"],["500 मिली","अर्धा लिटर"],["750 मिली","पाऊण लिटर"],["250 मिली","पाव लिटर"]]],
+  m1:[
+    ["धारण क्षमता म्हणजे काय?","एखाद्या भांड्यात जेवढा द्रव मावू शकतो, त्या द्रवाच्या प्रमाणाला भांड्याची धारण क्षमता म्हणतात."],
+    ["एका पेट्रोल टाकीची क्षमता 1500 लि. असून त्यात 1000 लि. पेट्रोल आहे, तर टाकी भरण्यास अजून किती पेट्रोल लागेल?","1500 - 1000 = 500 लिटर."],
+    ["6 लिटरचे मिलीलिटरमध्ये रूपांतर करा.","6000 मिलीलिटर."]
+  ],
+  m2:[
+    ["बेरीज करा: 14 लि. 250 मिली + 25 लि. 100 मिली.","39 लि. 350 मिली."],
+    ["वजाबाकी करा: 125 लि. 870 मिली - 63 लि. 340 मिली.","62 लि. 530 मिली."],
+    ["500 लि. टाकीत 375 लि. पाणी आहे, तर टाकी पूर्ण भरण्यास अजून किती पाणी लागेल?","500 - 375 = 125 लिटर."]
+  ],
+  m3:[
+    ["एका गवळ्याने सोमवारी 85 लि. 250 मिली व मंगळवारी 97 लि. 500 मिली दूध डेअरीला घातले, तर एकूण किती दूध घातले?","182 लि. 750 मिली."],
+    ["राजीवने कारमध्ये 12 लि. 800 मिली पेट्रोल भरले. प्रवासानंतर 3 लि. 500 मिली शिल्लक राहिले, तर प्रवासात किती पेट्रोल वापरले?","12 लि. 800 मिली - 3 लि. 500 मिली = 9 लि. 300 मिली."]
+  ],
+  m4:[
+    ["सुजाताने 2 लि. 500 मिली सूर्यफूल तेल, 1 लि. 000 मिली खोबरे तेल आणि 2 लि. 300 मिली शेंगतेल खरेदी केले, तर तिने एकूण किती तेल खरेदी केले?","2 लि. 500 मिली + 1 लि. 000 मिली + 2 लि. 300 मिली = 5 लि. 800 मिली."]
+  ],
+  pic:[["beaker","चित्रातील मापनपात्राची एकूण क्षमता आणि सध्या त्यातील पाण्याचे प्रमाण (मिली मध्ये) लिहा.","एकूण क्षमता = 400 ml, सध्या पाण्याचे प्रमाण = 250 ml (किंवा 200 ते 300 ml दरम्यान)."]]
+},
+"14":{
+  sem:"s2", title:"वेळ",
+  mcq:[
+    ["एका वर्षात किती महिने असतात?",["8","11","12","10"],"C) 12"],
+    ["अधिक वर्षात (लीप वर्ष) फेब्रुवारी महिन्याचे किती दिवस असतात?",["28","29","30","31"],"B) 29"],
+    ["रेल्वे निर्गमनाची वेळ 18:00 वा. म्हणजे 12 ताशी घड्याळात किती वाजले?",["6 pm","7 pm","6 am","8 pm"],"A) 6 pm"],
+    ["दुपारचे 3 तास 30 मिनिटे असे लिहितात:",["3:30 pm","3:30 am","3:00 am","3:45 am"],"A) 3:30 pm"],
+    ["अधिक वर्ष (लीप वर्ष) दर किती वर्षांनी येते?",["3","6","4","5"],"C) 4"]
+  ],
+  fill:[
+    ["1 मिनिट = ________ सेकंद.","60"],
+    ["1 तास = ________ मिनिटे.","60"],
+    ["एका वर्षात ________ आठवडे असतात.","52"],
+    ["सर्वात कमी दिवस असणारा महिना ________ आहे.","फेब्रुवारी"]
+  ],
+  tf:[
+    ["मे महिन्यात 31 दिवस असतात.","बरोबर"],
+    ["घड्याळातील मोठा काटा तास दर्शवतो.","चूक"],
+    ["सामान्य वर्षात 365 दिवस असतात.","बरोबर"]
+  ],
+  match:[[["1 आठवडा","7 दिवस"],["1 तास","3600 सेकंद"],["सकाळी 7:00","7:00 am"],["सायंकाळी 6:00","6:00 pm"]]],
+  m1:[
+    ["घड्याळातील मोठा काटा व लहान काटा काय दर्शवतात?","मोठा काटा मिनिटे आणि लहान काटा तास दर्शवतो."],
+    ["17:30 ही वेळ 12 ताशी घड्याळात (am/pm) लिहा.","5:30 pm."],
+    ["काही सेकंदात करता येणारी कोणतीही दोन कामे लिहा.","डोळ्यांची पापणी लवणे, टाळी वाजवणे, शिंकणे."]
+  ],
+  m2:[
+    ["रामू सकाळी 07:30 ला घरातून निघाला व 09:00 ला शाळेत पोहोचला, तर त्याला एकूण किती वेळ लागला?","1 तास 30 मिनिटे."],
+    ["2013 ते 2025 या कालावधीत एकूण किती लीप वर्षे येतात? त्यांची नावे लिहा.","एकूण 3 लीप वर्षे: 2016, 2020 आणि 2024."],
+    ["सातेरी दि. 03-10-2011 ते 07-10-2011 पर्यंत सहलीला गेला, तर तो एकूण किती दिवस सहलीला गेला?","5 दिवस."]
+  ],
+  m3:[
+    ["दसऱ्यानिमित्त शाळेला 02-10-2014 पासून 14 दिवसांची सुट्टी जाहीर झाली, तर सुट्टीनंतर शाळा कोणत्या तारखेला सुरू होईल?","2 + 14 = 16-10-2014 रोजी शाळा सुरू होईल."],
+    ["सकाळच्या व दुपारच्या वेळी केल्या जाणाऱ्या प्रत्येकी दोन कृतींची यादी करा.","सकाळ: दात घासणे, शाळेची प्रार्थना; दुपार: दुपारचे जेवण, वर्गात अभ्यास."]
+  ],
+  m4:[
+    ["दिनांक 10-09-2012 ते 07-10-2012 पर्यंत वस्तू प्रदर्शन भरविण्यात आले होते, तर ते प्रदर्शन एकूण किती दिवस चालले?","सप्टेंबरचे दिवस (10 ते 30) = 21 दिवस; ऑक्टोबरचे दिवस (1 ते 7) = 7 दिवस. एकूण = 21 + 7 = 28 दिवस."]
+  ],
+  pic:[["clock930","दिलेल्या घड्याळाचे निरीक्षण करून किती वाजले आहेत ते अंकात व शब्दांत लिहा.","9:30 (साडेनऊ वाजले आहेत)."]]
+},
+"15":{
+  sem:"s2", title:"माहिती संकलन आणि विवरण",
+  mcq:[
+    ["आलेखामधील आडव्या समांतर रेषेला काय म्हणतात?",["X-अक्ष","Y-अक्ष","स्तंभ","बिंदू"],"A) X-अक्ष"],
+    ["आलेखामधील उभ्या लंब रेषेला काय म्हणतात?",["X-अक्ष","Y-अक्ष","पाया","रेषा"],"B) Y-अक्ष"],
+    ["माहिती समान रुंदीच्या स्तंभांनी दर्शवली असेल, तर त्यास काय म्हणतात?",["वर्तुळ","स्तंभालेख","त्रिकोण","तक्ता"],"B) स्तंभालेख"],
+    ["'अनुपमा, गणेश, रमाकांत, मोहनराय' या नावांपैकी सर्वात कमी अक्षरे कोणत्या नावात आहेत?",["अनुपमा","गणेश","रमाकांत","मोहनराय"],"B) गणेश"],
+    ["गुलाब = 10, कमळ = 5, सूर्यफूल = 8, जास्वंद = 5 असल्यास एकूण फुले किती?",["25","28","30","23"],"B) 28"]
+  ],
+  fill:[
+    ["स्तंभालेखामध्ये सर्व स्तंभांची रुंदी ________ असते.","समान"],
+    ["गुलाब (10) आणि सूर्यफूल (8) यांच्या संख्येतील फरक ________ आहे.","2"],
+    ["सूर्यफूल (8) आणि जास्वंद (5) यांची एकूण संख्या ________ आहे.","13"],
+    ["वाचनालयात मराठी 17, हिंदी 5, कन्नड 13, इंग्रजी 4, संस्कृत 5 पुस्तके आहेत. सर्वात जास्त पुस्तके ________ भाषेतील आहेत.","मराठी"]
+  ],
+  tf:[
+    ["स्तंभालेखामुळे माहितीची तुलना करणे सोपे होते.","बरोबर"],
+    ["तक्त्यात माहिती सुव्यवस्थितपणे मांडली जाते.","बरोबर"],
+    ["स्तंभालेखातील स्तंभांची उंची संख्येवर अवलंबून नसते.","चूक"]
+  ],
+  match:[[["आडवी रेषा","X-अक्ष"],["उभी रेषा","Y-अक्ष"],["समान रुंदीचे स्तंभ","स्तंभालेख"],["माहितीची सुटसुटीत मांडणी","तक्ता"]]],
+  m1:[
+    ["स्तंभालेख म्हणजे काय?","संकलित माहिती समान रुंदीच्या उभ्या किंवा आडव्या स्तंभांद्वारे दर्शविणारा आलेख म्हणजे स्तंभालेख होय."],
+    ["तक्ता (Table) कशासाठी वापरतात?","गोळा केलेली माहिती सुव्यवस्थितपणे मांडण्यासाठी व वाचण्यासाठी."],
+    ["गुलाब 10, कमळ 5, सूर्यफूल 8, जास्वंद 5 यांत समान संख्या असणारी फुले कोणती?","कमळ आणि जास्वंद (प्रत्येकी 5)."]
+  ],
+  m2:[
+    ["स्तंभालेखाचे कोणतेही दोन महत्त्व लिहा.","1) माहिती एका नजरेत सहज समजते. 2) जास्तीत जास्त व कमीत कमी संख्या यांची तुलना लगेच करता येते."],
+    ["अनुपमा, गणेश, रमाकांत, मोहनराय या नावांत (1) सर्वात जास्त अक्षरे व (2) 4 अक्षरे असलेले नाव कोणते?","(1) मोहनराय (5 अक्षरे), (2) अनुपमा व रमाकांत (4 अक्षरे)."],
+    ["एका वाचनालयात मराठी 17, हिंदी 5, कन्नड 13, इंग्रजी 4 व संस्कृत 5 पुस्तके आहेत. एकूण पुस्तके किती?","17 + 5 + 13 + 4 + 5 = 44 पुस्तके."]
+  ],
+  m3:[
+    ["एका दूधविक्रेत्याने सोम 8 लि., मंगळ 5 लि., बुध 6 लि., गुरु 3 लि., शुक्र 6 लि., शनि 7 लि., रवि 4 लि. दूध विकले. सांगा: (1) सर्वात जास्त कोणत्या दिवशी? (2) सर्वात कमी कोणत्या दिवशी? (3) कोणत्या दोन दिवशी समान?","(1) सोमवार (8 लि.), (2) गुरुवार (3 लि.), (3) बुधवार व शुक्रवार (प्रत्येकी 6 लि.)."],
+    ["वरील दूधविक्रीच्या माहितीवरून (1) आठवड्यात विकलेले एकूण दूध आणि (2) मंगळवार व रविवारच्या विक्रीतील फरक काढा.","(1) 8+5+6+3+6+7+4 = 39 लिटर; (2) 5 - 4 = 1 लिटर."]
+  ],
+  m4:[
+    ["एका प्राणिसंग्रहालयात सिंह 5, हरीण 20, ससा 10 व माकड 15 आहेत. या माहितीवरून खालील उत्तरे द्या: (1) सर्वात जास्त प्राणी कोणते? (2) सर्वात कमी प्राणी कोणते? (3) एकूण प्राणी किती? (4) हरीण व ससा यांतील फरक किती?","(1) हरीण (20), (2) सिंह (5), (3) 5+20+10+15 = 50 प्राणी, (4) 20 - 10 = 10."]
+  ],
+  pic:[["bargraph","दिलेल्या स्तंभालेखाचे निरीक्षण करून सांगा: (1) सर्वात जास्त विद्यार्थ्यांना कोणता पदार्थ आवडतो? (2) सर्वात कमी कोणता पदार्थ आवडतो?","(1) चपाती (8 विद्यार्थी), (2) दोसा (4 विद्यार्थी)."]]
+},
+"16":{
+  sem:"s2", title:"नमुने आणि सममिती",
+  mcq:[
+    ["1, 2, 4, 8, 16, ________ या नमुन्यातील पुढील संख्या कोणती?",["20","24","32","30"],"C) 32"],
+    ["100, 80, 60, 40, ________ या नमुन्यातील पुढील संख्या कोणती?",["30","20","10","0"],"B) 20"],
+    ["चौरसाला एकूण किती सममिती रेषा असतात?",["1","2","3","4"],"D) 4"],
+    ["खालीलपैकी कोणत्या अक्षराला एकापेक्षा जास्त सममिती रेषा आहेत?",["A","Y","H","M"],"C) H"],
+    ["1, 4, 9, 16, ________ या नमुन्यातील पुढील संख्या कोणती?",["20","24","25","36"],"C) 25"]
+  ],
+  fill:[
+    ["10, 11, 13, 16, 20, ________.","25"],
+    ["(4 × 2) + ________ = 9.","1"],
+    ["16 ÷ ________ = 2.","8"],
+    ["आयताला एकूण ________ सममिती रेषा असतात.","2"]
+  ],
+  tf:[
+    ["वर्तुळाला असंख्य सममिती रेषा असतात.","बरोबर"],
+    ["1 + 3 + 5 = 9 = 3 × 3.","बरोबर"],
+    ["इंग्रजी अक्षर 'R' हे सममितीय आहे.","चूक"]
+  ],
+  match:[[["3, 5, 7, 9, ...","11"],["11, 12, 13, 14, ...","15"],["11, 21, 31, 41, ...","51"],["6, 12, 18, 24, ...","30"]]],
+  m1:[
+    ["नमुना पूर्ण करा: 64, 32, 16, 8, ________.","4."],
+    ["नमुना पूर्ण करा: 1, 1, 2, 3, 5, 8, ________.","13."],
+    ["सममिती म्हणजे काय?","एखाद्या आकृतीला मधोमध दुमडल्यास तिचे दोन भाग एकमेकांवर तंतोतंत जुळतात, त्या गुणधर्माला सममिती म्हणतात."]
+  ],
+  m2:[
+    ["खालील अक्षरांपैकी कोणती अक्षरे सममितीय आहेत? A, B, Q, R, M, O, H, X.","A, B, M, O, H, X ही अक्षरे सममितीय आहेत."],
+    ["रिकाम्या जागी योग्य संख्या भरा: (1) (____ × 2) + 1 = 11, (2) (6 × ____) + 1 = 13.","(1) 5, (2) 2."],
+    ["तुमच्या आजूबाजूला दिसणाऱ्या कोणत्याही तीन सममितीय वस्तूंची नावे लिहा.","फुलपाखरू, झाडाचे पान, वही/पुस्तक, ताट."]
+  ],
+  m3:[
+    ["खालील आकृत्यांमध्ये किती सममिती रेषा काढता येतात ते लिहा: (1) चौरस, (2) आयत, (3) समभुज त्रिकोण.","(1) चौरस = 4, (2) आयत = 2, (3) समभुज त्रिकोण = 3."],
+    ["नमुन्यातील पुढील दोन संख्या लिहा: (1) 25, 30, 35, ___, ___; (2) 50, 40, 30, ___, ___; (3) 100, 200, 300, ___, ___.","(1) 40, 45; (2) 20, 10; (3) 400, 500."]
+  ],
+  m4:[
+    ["बेरीज नमुना पूर्ण करा व 5 चा गुणाकार नमुना (पटीतील पहिल्या 6 संख्या) लिहा: 1 + 3 = 4 = 2 × 2; 1 + 3 + 5 = 9 = 3 × 3; 1 + 3 + 5 + 7 = ?","1 + 3 + 5 + 7 = 16 = 4 × 4. 5 चा पटीतील नमुना: 5, 10, 15, 20, 25, 30."]
+  ],
+  pic:[["symmetry","चित्रातील चौरस व आयत या आकृत्यांना एकूण किती सममिती रेषा असतात ते लिहा.","चौरसाला 4 सममिती रेषा आणि आयताला 2 सममिती रेषा असतात."]]
+},
+"17":{
+  sem:"s2", title:"टॅनग्रॅम आणि विशिष्ट रचना",
+  mcq:[
+    ["टॅनग्रॅममध्ये एकूण किती तुकडे असतात?",["5","7","6","8"],"B) 7"],
+    ["7 तुकड्यांच्या टॅनग्रॅममध्ये किती त्रिकोण असतात?",["3","4","5","2"],"C) 5"],
+    ["7 तुकड्यांच्या टॅनग्रॅममध्ये किती चौरस असतात?",["1","2","3","4"],"A) 1"],
+    ["7 तुकड्यांच्या टॅनग्रॅममध्ये 5 त्रिकोण व 1 चौरसाव्यतिरिक्त उरलेला तुकडा कोणता?",["वर्तुळ","षटकोन","समांतरभुज चौकोन","पंचकोन"],"C) समांतरभुज चौकोन"],
+    ["दोन मोठ्या त्रिकोणांचे क्षेत्रफळ पूर्ण टॅनग्रॅम चौरसाच्या किती पट असते?",["अर्धा (1/2)","पाव (1/4)","दुप्पट","पूर्ण"],"A) अर्धा (1/2)"]
+  ],
+  fill:[
+    ["टॅनग्रॅम हे एक प्राचीन चिनी ________ आहे.","कोडे (खेळ)"],
+    ["टॅनग्रॅमचे तुकडे वापरून आपण विविध भौमितिक ________ रचू शकतो.","आकृत्या"],
+    ["एका मोठ्या त्रिकोणाचे क्षेत्रफळ = ________ छोट्या त्रिकोणांचे क्षेत्रफळ.","4"],
+    ["सहा बाजू असलेल्या बंदिस्त आकृतीला ________ म्हणतात.","षटकोन"]
+  ],
+  tf:[
+    ["टॅनग्रॅममध्ये एकूण 7 भौमितिक तुकडे असतात.","बरोबर"],
+    ["टॅनग्रॅममध्ये वर्तुळ हा तुकडा असतो.","चूक"],
+    ["टॅनग्रॅमच्या तुकड्यांपासून पक्षी व प्राण्यांच्या आकृत्या बनवता येतात.","बरोबर"]
+  ],
+  match:[[["त्रिकोण","3 बाजू"],["चौरस","4 समान बाजू"],["षटकोन","6 बाजू"],["टॅनग्रॅम","7 तुकड्यांचे कोडे"]]],
+  m1:[
+    ["टॅनग्रॅम म्हणजे काय?","सात भौमितिक तुकड्यांपासून वेगवेगळ्या आकृत्या तयार करण्याचा एक सर्जनशील खेळ (कोडे) म्हणजे टॅनग्रॅम होय."],
+    ["टॅनग्रॅमच्या 7 तुकड्यांची नावे सांगा.","5 त्रिकोण (2 मोठे, 1 मध्यम, 2 छोटे), 1 चौरस आणि 1 समांतरभुज चौकोन."],
+    ["दोन छोटे त्रिकोण जोडून कोणती आकृती तयार करता येते?","चौरस किंवा मोठा त्रिकोण किंवा समांतरभुज चौकोन."]
+  ],
+  m2:[
+    ["टॅनग्रॅम खेळण्याचे कोणतेही दोन फायदे लिहा.","1) भौमितिक आकारांची ओळख व समज वाढते. 2) कल्पकता, एकाग्रता व सर्जनशीलता विकसित होते."],
+    ["टॅनग्रॅममधील त्रिकोण व चौरस यांचा वापर करून तुम्ही कोणत्या दोन आकृत्या तयार करू शकता?","घर, बोट, मासा, पक्षी, मांजर (कोणत्याही दोन)."],
+    ["चौरस आणि आयत यांमधील एक साम्य व एक फरक लिहा.","साम्य: दोघांनाही 4 बाजू व 4 कोन असतात. फरक: चौरसाच्या सर्व बाजू समान असतात, तर आयताच्या समोरासमोरील बाजू समान असतात."]
+  ],
+  m3:[
+    ["7 तुकड्यांच्या टॅनग्रॅममधील सर्व तुकड्यांची संख्या व प्रकार स्पष्ट करा.","2 मोठे त्रिकोण, 1 मध्यम त्रिकोण, 2 छोटे त्रिकोण, 1 चौरस आणि 1 समांतरभुज चौकोन असे एकूण 7 तुकडे असतात."],
+    ["फरशांच्या नक्षीकामात (Tiles pattern) वापरल्या जाणाऱ्या कोणत्याही तीन भौमितिक आकारांची नावे लिहून त्यांची वैशिष्ट्ये लिहा.","चौरस (4 समान बाजू), आयत (समोरासमोरील बाजू समान), षटकोन (6 बाजू)."]
+  ],
+  m4:[
+    ["टॅनग्रॅम खेळाचे चार शैक्षणिक फायदे लिहा व त्रिकोण-चौरस वापरून एका घराची किंवा बोटीची आकृती काढा.","1) आकार व क्षेत्रफळाची कल्पना स्पष्ट होते. 2) तर्कशक्ती व समस्या सोडवण्याचे कौशल्य वाढते. 3) हस्तकौशल्य सुधारते. 4) आनंददायी गणित शिक्षण होते. (सोबत त्रिकोण व चौरसाने घर/बोट काढावी.)"]
+  ]
+},
+"18":{
+  sem:"s2", title:"घनाकृती",
+  mcq:[
+    ["फाशाला असणाऱ्या पृष्ठभागांची संख्या किती?",["4","6","8","5"],"B) 6"],
+    ["दोन पृष्ठभाग मिळणाऱ्या रेषेला काय म्हणतात?",["शिरोबिंदू","कडा","कोन","बाजू"],"B) कडा"],
+    ["खालीलपैकी कोणती वस्तू घनायत (इष्टिकाचिती) आहे?",["आगपेटी","आईस्क्रीम कोन","सिलिंडर","चेंडू"],"A) आगपेटी"],
+    ["घनाकृती या ________ मितीय आकृत्या असतात.",["एक","द्वि","त्रि","चार"],"C) त्रि"],
+    ["कडा आणि शिरोबिंदू नसलेली घनाकृती कोणती?",["घनायत","घन","शंकू","गोल"],"D) गोल"]
+  ],
+  fill:[
+    ["ज्या ठिकाणी दोन किंवा अधिक कडा एकत्र येतात त्याला ________ म्हणतात.","शिरोबिंदू"],
+    ["समान आकाराची नाणी एकावर एक ठेवल्यास ________ (वृत्तचित्ती) आकार तयार होतो.","सिलिंडर"],
+    ["शंकूमध्ये असणाऱ्या शिरोबिंदूंची संख्या ________ असते.","1"],
+    ["त्रिमितीय आकृत्यांना द्विमितीय आकृतीत उघडून दाखवलेल्या आकृतीला ________ म्हणतात.","जालाकृती (Net)"]
+  ],
+  tf:[
+    ["घनाला 8 शिरोबिंदू, 12 कडा आणि 6 पृष्ठभाग असतात.","बरोबर"],
+    ["शंकूला 1 शिरोबिंदू, 1 सपाट पृष्ठभाग व 1 वक्र पृष्ठभाग असतो.","बरोबर"],
+    ["गोलाला 2 वक्र पृष्ठभाग असतात.","चूक"]
+  ],
+  match:[[["फासा / रुबिक क्यूब","घन"],["आगपेटी / वीट","घनायत"],["आईस्क्रीम कोन","शंकू"],["चेंडू","गोल"]]],
+  m1:[
+    ["घनाचे कोणतेही दोन उदाहरणे द्या.","फासा, रुबिक क्यूब, खडूचा चौकोनी डबा."],
+    ["गोलाची कोणतीही दोन उदाहरणे द्या.","चेंडू, लाडू, गोटी, पृथ्वी."],
+    ["समतल आकृत्या कोणत्या मितीय असतात?","द्विमितीय (2D) असतात."]
+  ],
+  m2:[
+    ["घनायताची कोणतीही चार उदाहरणे द्या.","आगपेटी, पुस्तक, वीट, कंपास पेटी."],
+    ["घन आणि घनायत यांमधील फरक लिहा.","घनाचे सर्व 6 पृष्ठभाग चौरसाकृती व समान असतात; घनायताचे पृष्ठभाग आयताकृती असतात."],
+    ["वृत्तचित्तीला (सिलिंडरला) किती सपाट पृष्ठभाग, वक्र पृष्ठभाग व वक्र कडा असतात?","2 सपाट पृष्ठभाग, 1 वक्र पृष्ठभाग आणि 2 वक्र कडा."]
+  ],
+  m3:[
+    ["समतल आकृत्या (2D) आणि घनाकृती (3D) यांमधील तीन फरक लिहा.","1) समतल आकृत्यांना फक्त लांबी व रुंदी असते; घनाकृतींना लांबी, रुंदी व उंची असते. 2) समतल आकृत्या सपाट कागदावर मावतात; घनाकृती जागा व्यापतात. 3) उदा. समतल: चौरस, वर्तुळ; घनाकृती: घन, गोल."],
+    ["तुमच्या परिसरातील शंकू आकाराच्या कोणत्याही तीन वस्तूंची नावे लिहून शंकूचे गुणधर्म लिहा.","आईस्क्रीम कोन, वाढदिवसाची टोपी, मेहंदीचा कोन. शंकूला 1 शिरोबिंदू, 1 सपाट व 1 वक्र पृष्ठभाग असतो."]
+  ],
+  m4:[
+    ["5 सें.मी. लांबी, 4 सें.मी. रुंदी आणि 3 सें.मी. उंची असणाऱ्या घनायताच्या कडा, शिरोबिंदू व पृष्ठभागांची संख्या लिहा आणि त्यामध्ये 1 चौ.सें.मी. (1 घ.सें.मी.) चे किती घन तयार होतील ते काढा.","घनायताला 6 पृष्ठभाग, 12 कडा व 8 शिरोबिंदू असतात. एकूण लहान घन = 5 × 4 × 3 = 60 घन."]
+  ],
+  pic:[["cubeNet","दिलेली जालाकृती (Net) कोणत्या घनाकृतीची आहे ते ओळखा व तिच्या पृष्ठभाग, कडा आणि शिरोबिंदूंची संख्या लिहा.","ही घनाची (Cube) जालाकृती आहे. पृष्ठभाग = 6, कडा = 12, शिरोबिंदू = 8."]]
+}
+};
 
-        // Select Random Questions
-        // 2 MCQ, 2 Fill, 2 Solve, 1 Long
-        var mcqs = pickRandom(chapterData.mcq, 2);
-        var fills = pickRandom(chapterData.fill, 2);
-        var solves = pickRandom(chapterData.solve, 2);
-        var longs = pickRandom(chapterData.long, 1);
+var lessonWrap=root.querySelector("#sg4m26Lessons"),school=root.querySelector("#sg4m26School"),test=root.querySelector("#sg4m26Test"),timeEl=root.querySelector("#sg4m26Time"),statusEl=root.querySelector("#sg4m26Status"),previewArea=root.querySelector("#sg4m26PreviewArea"),paper=root.querySelector("#sg4m26Paper"),btnGen=root.querySelector("#sg4m26Generate"),btnKey=root.querySelector("#sg4m26Key"),btnPrev=root.querySelector("#sg4m26Preview"),btnPrint=root.querySelector("#sg4m26Print"),btnAll=root.querySelector("#sg4m26SelectAll");
+var current=null,paperMode="qcas",activeCat="all",targetMarks=15;
 
-        var html = '<div class="sg5-watermark">SmartGuruji </div>';
-        
-        html += '<div class="sg5-paper-header">';
-        html += '<h1 class="sg5-school-title">' + school + '</h1>';
-        html += '<h2 class="sg5-exam-title">LBA आधारित सराव चाचणी</h2>';
-        html += '<div class="sg5-meta-row"><span>इयत्ता: 5 वी</span><span>विषय: गणित</span></div>';
-        html += '<div class="sg5-meta-row"><span>पाठ: ' + chapterData.title + '</span><span>गुण: 10</span></div>';
-        html += '</div>';
+Object.keys(DB).forEach(function(k){
+  var it=DB[k];
+  var lab=document.createElement("label");
+  lab.className="sg4m26-lesson";
+  lab.setAttribute("data-sem",it.sem);
+  var bdg=it.sem==="s1"?'<span class="sg4m26-badge sg4m26-bS1">सत्र 1</span>':'<span class="sg4m26-badge sg4m26-bS2">सत्र 2</span>';
+  var picBdg=it.pic?' 🖼️':'';
+  lab.innerHTML='<input type="checkbox" class="sg4m26-chk" value="'+k+'"> <span>'+bdg+'प्रकरण '+k+'. '+it.title+picBdg+'</span>';
+  lessonWrap.appendChild(lab);
+});
 
-        // Q1. MCQ (2 Marks)
-        html += '<div class="sg5-q-main">प्र.१. योग्य उत्तर निवडून लिहा. (२ गुण)</div>';
-        var keyHtml = '<div class="sg5-key-sheet"><div class="sg5-key-title">उत्तरतालिका (Answer Key)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.१. योग्य उत्तर:</div>';
-        
-        for(var i=0; i<mcqs.length; i++){
-            html += '<div class="sg5-q-sub">' + mcqs[i].q + '</div>';
-            html += '<div class="sg5-options">';
-            for(var j=0; j<mcqs[i].opts.length; j++){
-                html += '<span>' + String.fromCharCode(65+j) + ') ' + mcqs[i].opts[j] + '</span>';
-            }
-            html += '</div>';
-            keyHtml += '<div class="sg5-key-ans">' + mcqs[i].q.split(' ')[0] + ' उत्तर: ' + mcqs[i].ans + '</div>';
-        }
+var markBtns=root.querySelectorAll(".sg4m26-markBtn");
+for(var m=0;m<markBtns.length;m++){
+  markBtns[m].addEventListener("click",function(){
+    targetMarks=parseInt(this.getAttribute("data-marks"),10)||15;
+    for(var j=0;j<markBtns.length;j++){markBtns[j].classList.remove("sg4m26-active");}
+    this.classList.add("sg4m26-active");
+    timeEl.value=(targetMarks===15?"30":(targetMarks===20?"45":"60"));
+  });
+}
 
-        // Q2. Fill in the blanks (2 Marks)
-        html += '<div class="sg5-q-main">प्र.२. रिकाम्या जागा भरा / एका वाक्यात उत्तरे लिहा. (२ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.२. अचूक उत्तरे:</div>';
-        for(var i=0; i<fills.length; i++){
-            html += '<div class="sg5-q-sub">' + fills[i].q + '</div><div class="sg5-ans-line"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + fills[i].q.split(' ')[0] + ' उत्तर: ' + fills[i].ans + '</div>';
-        }
-
-        // Q3. Solve (4 Marks)
-        html += '<div class="sg5-q-main">प्र.३. खालील उदाहरणे सोडवा. (४ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.३. अचूक उत्तरे:</div>';
-        for(var i=0; i<solves.length; i++){
-            html += '<div class="sg5-q-sub">' + solves[i].q + '</div><div class="sg5-ans-box"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + solves[i].q.split(' ')[0] + ' उत्तर: ' + solves[i].ans + '</div>';
-        }
-
-        // Q4. Long (2 Marks)
-        html += '<div class="sg5-q-main">प्र.४. खालील शाब्दिक उदाहरणे सोडवा / सविस्तर उत्तरे लिहा. (२ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.४. अचूक उत्तरे:</div>';
-        for(var i=0; i<longs.length; i++){
-            html += '<div class="sg5-q-sub">' + longs[i].q + '</div><div class="sg5-ans-box" style="height: 100px;"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + longs[i].q.split(' ')[0] + ' उत्तर: ' + longs[i].ans + '</div>';
-        }
-
-        keyHtml += '</div>'; // End Key
-
-        document.getElementById("sg5PaperTarget").innerHTML = html + keyHtml;
-
-        // Enable buttons
-        document.getElementById("sg5BtnKey").disabled = false;
-        document.getElementById("sg5BtnPreview").disabled = false;
-        document.getElementById("sg5BtnPrint").disabled = false;
-        var previewArea = document.getElementById("sg5PreviewArea");
-        previewArea.style.display = "block";
-        previewArea.scrollIntoView({behavior: "smooth", block: "start"});
+var catBtns=root.querySelectorAll(".sg4m26-catBtn");
+for(var c=0;c<catBtns.length;c++){
+  catBtns[c].addEventListener("click",function(){
+    activeCat=this.getAttribute("data-cat");
+    for(var j=0;j<catBtns.length;j++){catBtns[j].classList.remove("sg4m26-catOn");}
+    this.classList.add("sg4m26-catOn");
+    var items=lessonWrap.querySelectorAll(".sg4m26-lesson");
+    for(var k=0;k<items.length;k++){
+      items[k].style.display=(activeCat==="all"||items[k].getAttribute("data-sem")===activeCat)?"flex":"none";
     }
+  });
+}
 
-    function escapeHtml(value) {
-        return String(value)
-            .replace(/&/g, "&amp;")
-            .replace(/</g, "&lt;")
-            .replace(/>/g, "&gt;")
-            .replace(/"/g, "&quot;")
-            .replace(/'/g, "&#39;");
-    }
+function syncModeTabs(mode){
+  paperMode=mode;
+  var btns=root.querySelectorAll(".sg4m26-tabBtn,.sg4m26-miniTab");
+  for(var i=0;i<btns.length;i++){
+    if(btns[i].getAttribute("data-mode")===mode){btns[i].classList.add("sg4m26-active");}
+    else{btns[i].classList.remove("sg4m26-active");}
+  }
+  if(current){render();}
+}
+var modeBtns=root.querySelectorAll(".sg4m26-tabBtn,.sg4m26-miniTab");
+for(var mb=0;mb<modeBtns.length;mb++){
+  modeBtns[mb].addEventListener("click",function(){syncModeTabs(this.getAttribute("data-mode"));});
+}
 
-    function pickRandom(arr, count) {
-        var copy = arr.slice();
-        var result = [];
-        for(var i=0; i<count; i++) {
-            if(copy.length === 0) break;
-            var idx = Math.floor(Math.random() * copy.length);
-            result.push(copy[idx]);
-            copy.splice(idx, 1);
-        }
-        return result;
-    }
+function esc(v){var d=document.createElement("div");d.textContent=v==null?"":String(v);return d.innerHTML;}
+function shuf(a){var x=a.slice(),i,j,t;for(i=x.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=x[i];x[i]=x[j];x[j]=t;}return x;}
+function checked(){return Array.prototype.slice.call(root.querySelectorAll(".sg4m26-chk:checked")).map(function(x){return x.value;});}
+function msg(t,good){statusEl.className="sg4m26-status "+(good?"sg4m26-ok":"sg4m26-warn");statusEl.textContent=t;}
+function pool(ids,type){var a=[];ids.forEach(function(id){if(DB[id][type]){a=a.concat(DB[id][type]);}});return shuf(a);}
 
-    function toggleKey() {
-        var keySheet = document.querySelector('.sg5-key-sheet');
-        if(keySheet) {
-            if(keySheet.style.display === 'block') {
-                keySheet.style.display = 'none';
-            } else {
-                keySheet.style.display = 'block';
-            }
-        }
-    }
+function generate(){
+  var ids=checked();
+  if(!ids.length){msg("कृपया किमान एक प्रकरण निवडा.",false);alert("कृपया किमान एक प्रकरण निवडा.");return;}
+  var p={
+    mcq:pool(ids,"mcq"),fill:pool(ids,"fill"),tf:pool(ids,"tf"),match:pool(ids,"match"),
+    m1:pool(ids,"m1"),m2:pool(ids,"m2"),m3:pool(ids,"m3"),m4:pool(ids,"m4"),pic:pool(ids,"pic")
+  };
+  var cfg;
+  if(targetMarks===15){
+    cfg={mcq:3,fill:2,tf:2,match:0,m1:2,m2:3,m3:0,m4:0,pic:0};
+    if(p.pic.length){cfg.pic=1;cfg.m2=2;}
+  } else if(targetMarks===20){
+    cfg={mcq:4,fill:2,tf:2,match:1,m1:2,m2:2,m3:0,m4:1,pic:0};
+    if(p.pic.length){cfg.pic=1;cfg.m2=1;}
+  } else {
+    cfg={mcq:5,fill:4,tf:3,match:1,m1:3,m2:3,m3:1,m4:1,pic:0};
+    if(p.pic.length){cfg.pic=1;cfg.m2=2;}
+  }
 
-    function togglePreview() {
-        var preview = document.getElementById("sg5PreviewArea");
-        if(preview.style.display === 'block') {
-            preview.style.display = 'none';
-        } else {
-            preview.style.display = 'block';
-            preview.scrollIntoView({behavior: "smooth"});
-        }
-    }
+  var sel={
+    mcq:p.mcq.slice(0,cfg.mcq),
+    fill:p.fill.slice(0,cfg.fill),
+    tf:p.tf.slice(0,cfg.tf),
+    match:p.match.slice(0,cfg.match),
+    m1:p.m1.slice(0,cfg.m1),
+    pic:p.pic.slice(0,cfg.pic),
+    m2:p.m2.slice(0,cfg.m2),
+    m3:p.m3.slice(0,cfg.m3),
+    m4:p.m4.slice(0,cfg.m4)
+  };
+  var totalMarks=sel.mcq.length+sel.fill.length+sel.tf.length+sel.match.length*2+sel.m1.length+sel.pic.length*2+sel.m2.length*2+sel.m3.length*3+sel.m4.length*4;
+  var baseTest=test.value.trim()||"अध्ययन आधारित मूल्यमापन (LBA / FA)";
+  var lessonNums=ids.join(", ");
+  var lessonNames=ids.map(function(id){return id+". "+DB[id].title;}).join(" | ");
+  current={
+    school:school.value.trim()||"सरकारी मराठी उच्च प्राथमिक शाळा",
+    test:baseTest+" (प्रकरण क्र.: "+lessonNums+")",
+    lessonSummary:lessonNames,
+    marks:totalMarks,
+    time:timeEl.value,
+    sel:sel
+  };
+  render();
+  previewArea.style.display="block";
+  btnKey.disabled=false;btnPrev.disabled=false;btnPrint.disabled=false;
+  btnKey.textContent="🔑 उत्तरतालिका दाखवा / लपवा";
+  msg(totalMarks+" गुणांची इयत्ता 4 थी गणित प्रश्नपत्रिका (प्रकरण क्र.: "+lessonNums+") यशस्वीरीत्या तयार झाली.",true);
+  setTimeout(function(){try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}},60);
+}
 
-    // Bind Events
-    document.getElementById("sg5BtnGenerate").addEventListener("click", generatePaper);
-    document.getElementById("sg5BtnKey").addEventListener("click", toggleKey);
-    document.getElementById("sg5BtnPreview").addEventListener("click", togglePreview);
-    document.getElementById("sg5BtnPrint").addEventListener("click", printPaper);
+function render(){
+  var d=current,s=d.sel,isAns=(paperMode==="qcas"),h="",key="",qn=1;
+  paper.className="sg4m26-sheet"+(isAns?"":" sg4m26-qpOnly");
+  h+='<div class="sg4m26-header">';
+  h+='<div class="sg4m26-school">'+esc(d.school)+'</div>';
+  h+='<div class="sg4m26-test">'+esc(d.test)+'</div>';
+  h+='<div class="sg4m26-lessonInfo">घटक : '+esc(d.lessonSummary)+'</div>';
+  h+='<div class="sg4m26-modeBadge">'+(isAns?"प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)":"प्रश्नपत्रिका (Question Paper)")+'</div>';
+  h+='<div class="sg4m26-meta"><span>इयत्ता: 4 थी</span><span>विषय: गणित</span><span>एकूण गुण: '+d.marks+'</span><span>वेळ: '+d.time+' मिनिटे</span></div>';
+  if(isAns){
+    h+='<div class="sg4m26-studentRow"><span>विद्यार्थ्याचे नाव: ____________________________________</span><span>हजेरी क्र.: ______</span><span>दिनांक: ___/___/20__</span></div>';
+  }
+  h+='</div>';
 
-    function printPaper() {
-        var paper = document.getElementById("sg5PaperTarget");
-        if (!paper || !paper.innerHTML.trim()) return;
+  key='<div id="sg4m26KeySheet" class="sg4m26-keySheet"><div class="sg4m26-keyTitle">उत्तरतालिका (Answer Key)</div>';
 
-        var printWindow = window.open("", "_blank", "width=900,height=700");
-        if (!printWindow) {
-            alert("Print window उघडता आले नाही. कृपया Pop-up परवानगी द्या.");
-            return;
-        }
+  if(s.mcq.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. योग्य पर्याय निवडून उत्तरे लिहा.</span><span class="sg4m26-qmarks">['+s.mcq.length+' × 1 = '+s.mcq.length+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. बहुपर्यायी उत्तरे:</span></div>';
+    s.mcq.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[0])+'</div><div class="sg4m26-options">';
+      x[1].forEach(function(o,j){h+='<div>'+String.fromCharCode(65+j)+') '+esc(o)+'</div>';});
+      h+='</div>';
+      if(isAns){h+='<div class="sg4m26-ansLine"><span>उत्तर:</span><span class="sg4m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[2])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
 
-        var printDoc = printWindow.document;
-        printDoc.open();
-        printDoc.write("<!DOCTYPE html><html lang='mr'><head><meta charset='UTF-8'>");
-        printDoc.write("<meta name='viewport' content='width=device-width, initial-scale=1'>");
-        printDoc.write("<title>इयत्ता 5 वी गणित - LBA प्रश्नपत्रिका</title>");
-        printDoc.write("<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap' rel='stylesheet'>");
-        printDoc.write("<style>");
-        printDoc.write("@page{size:A4 portrait;margin:15mm}*{box-sizing:border-box}body{margin:0;color:#000;font-family:'Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:12pt;line-height:1.5}");
-        printDoc.write(".sg5-a4-sheet{width:100%;min-height:0;margin:0;padding:0 0 18mm;position:relative;box-shadow:none}");
-        printDoc.write(".sg5-paper-header{text-align:center;border-bottom:2px solid #000;padding-bottom:10px;margin-bottom:15px}");
-        printDoc.write(".sg5-school-title{font-size:20pt;font-weight:900;margin:0}.sg5-exam-title{font-size:15pt;font-weight:800;margin:5px 0}");
-        printDoc.write(".sg5-meta-row{display:flex;justify-content:space-between;gap:12px;font-weight:700;margin-top:8px;font-size:11pt}");
-        printDoc.write(".sg5-q-main{font-weight:900;font-size:12pt;margin:14px 0 5px;break-after:avoid}");
-        printDoc.write(".sg5-q-sub{font-weight:600;margin:8px 0 4px 12px;break-inside:avoid}");
-        printDoc.write(".sg5-options{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-left:25px;margin-bottom:10px}");
-        printDoc.write(".sg5-ans-line{width:95%;height:20px;border-bottom:1px dotted #666;margin:5px 0 10px 25px}");
-        printDoc.write(".sg5-ans-box{width:95%;height:60px;border:1px solid #999;margin:5px 0 10px 25px}");
-        printDoc.write(".sg5-key-sheet{display:none;margin-top:20px;border-top:3px dashed #aaa;padding-top:15px}");
-        printDoc.write(".sg5-key-title{text-align:center;font-size:16pt;font-weight:900;text-decoration:underline;margin-bottom:15px}");
-        printDoc.write(".sg5-key-ans{font-weight:700;margin:0 0 6px 20px;color:#000}");
-        printDoc.write(".sg5-watermark{position:fixed;bottom:2mm;right:2mm;font-size:10pt;font-weight:800;color:#999;font-style:italic}");
-        printDoc.write("</style></head><body>");
-        printDoc.write("<main class='sg5-a4-sheet'>" + paper.innerHTML + "</main>");
-        printDoc.write("</body></html>");
-        printDoc.close();
+  if(s.fill.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. रिकाम्या जागी योग्य संख्या / शब्द भरा.</span><span class="sg4m26-qmarks">['+s.fill.length+' × 1 = '+s.fill.length+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. रिकाम्या जागा:</span></div>';
+    s.fill.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg4m26-ansLine"><span>उत्तर:</span><span class="sg4m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
 
-        var key = printDoc.querySelector(".sg5-key-sheet");
-        if (key) key.style.display = "none";
-        printWindow.focus();
-        setTimeout(function() {
-            printWindow.print();
-            printWindow.close();
-        }, 500);
-    }
+  if(s.tf.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. खालील विधाने चूक की बरोबर ते लिहा.</span><span class="sg4m26-qmarks">['+s.tf.length+' × 1 = '+s.tf.length+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. चूक की बरोबर:</span></div>';
+    s.tf.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[0])+' &nbsp;&nbsp;[ ____________ ]</div></div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
 
+  if(s.match.length){
+    var pairs=s.match[0];
+    var rights=shuf(pairs.map(function(pr){return pr[1];}));
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. योग्य जोड्या जुळवा.</span><span class="sg4m26-qmarks">[4 × ½ = 2 गुण]</span></div>';
+    h+='<div class="sg4m26-qblock"><table class="sg4m26-matchTbl"><thead><tr><th>अ गट</th><th>ब गट</th>'+(isAns?'<th>उत्तर</th>':'')+'</tr></thead><tbody>';
+    pairs.forEach(function(pr,i){
+      h+='<tr><td>'+(i+1)+') '+esc(pr[0])+'</td><td>'+String.fromCharCode(65+i)+') '+esc(rights[i])+'</td>'+(isAns?'<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>':'')+'</tr>';
+    });
+    h+='</tbody></table></div></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. योग्य जोड्या:</span></div>';
+    pairs.forEach(function(pr,i){
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(pr[0])+' — '+esc(pr[1])+'</div>';
+    });
+    qn++;
+  }
+
+  if(s.m1.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची उत्तरे लिहा / सोडवा.</span><span class="sg4m26-qmarks">['+s.m1.length+' × 1 = '+s.m1.length+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. एक गुणाची उत्तरे:</span></div>';
+    s.m1.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg4m26-ansLine"><span>उत्तर:</span><span class="sg4m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.pic.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. आकृतीचे / चित्राचे निरीक्षण करून उत्तर लिहा.</span><span class="sg4m26-qmarks">['+s.pic.length+' × 2 = '+(s.pic.length*2)+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. चित्राधारित उत्तर:</span></div>';
+    s.pic.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[1])+'</div>';
+      h+='<div class="sg4m26-picBox">'+(SVGS[x[0]]||"")+'</div>';
+      if(isAns){h+='<div class="sg4m26-box"></div>';}
+      h+='</div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[2])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m2.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. खालील उदाहरणे सोडवा.</span><span class="sg4m26-qmarks">['+s.m2.length+' × 2 = '+(s.m2.length*2)+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. दोन गुणांची उत्तरे:</span></div>';
+    s.m2.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg4m26-box"></div>';}
+      h+='</div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m3.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. खालील शाब्दिक उदाहरणे सोडवा.</span><span class="sg4m26-qmarks">['+s.m3.length+' × 3 = '+(s.m3.length*3)+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. तीन गुणांची उत्तरे:</span></div>';
+    s.m3.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg4m26-box sg4m26-medbox"></div>';}
+      h+='</div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m4.length){
+    h+='<div class="sg4m26-sec"><div class="sg4m26-qhead"><span>प्र. '+qn+'. खालील समस्या सविस्तर सोडवा.</span><span class="sg4m26-qmarks">['+s.m4.length+' × 4 = '+(s.m4.length*4)+' गुण]</span></div>';
+    key+='<div class="sg4m26-qhead"><span>प्र. '+qn+'. चार गुणांचे उत्तर:</span></div>';
+    s.m4.forEach(function(x,i){
+      h+='<div class="sg4m26-qblock"><div class="sg4m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg4m26-box sg4m26-longbox"></div>';}
+      h+='</div>';
+      key+='<div class="sg4m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';
+  }
+
+  h+='<div class="sg4m26-watermark">SmartGuruji</div>';
+  key+='</div>';
+  paper.innerHTML=h+key;
+}
+
+btnGen.addEventListener("click",function(e){e.preventDefault();generate();});
+btnAll.addEventListener("click",function(){
+  var vis=Array.prototype.slice.call(lessonWrap.querySelectorAll(".sg4m26-lesson")).filter(function(el){return el.style.display!=="none";});
+  var allOn=vis.every(function(el){return el.querySelector(".sg4m26-chk").checked;});
+  vis.forEach(function(el){el.querySelector(".sg4m26-chk").checked=!allOn;});
+});
+btnKey.addEventListener("click",function(){
+  if(!current) return;
+  var s=paper.querySelector("#sg4m26KeySheet");
+  if(!s) return;
+  var show=s.style.display!=="block";
+  s.style.display=show?"block":"none";
+  btnKey.textContent=show?"🔐 उत्तरतालिका लपवा":"🔑 उत्तरतालिका दाखवा / लपवा";
+});
+btnPrev.addEventListener("click",function(){
+  if(!current) return;
+  try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}
+});
+btnPrint.addEventListener("click",function(){
+  if(!current){alert("प्रथम पेपर तयार करा.");return;}
+  var clone=paper.cloneNode(true);
+  var ks=clone.querySelector("#sg4m26KeySheet");
+  if(ks){ks.remove();}
+  var pCss="@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap');@page{size:A4 portrait;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{margin:0;padding:0;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:15px;line-height:1.62}.sg4m26-sheet{width:100%;min-height:270mm;padding:10mm 11mm 16mm;background:#fff;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px}.sg4m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px}.sg4m26-school{font-size:20px;font-weight:800;margin:0}.sg4m26-test{font-size:16.5px;font-weight:800;margin:2px 0 3px}.sg4m26-lessonInfo{font-size:13px;font-weight:700;color:#1e293b;margin:0 0 4px}.sg4m26-modeBadge{display:inline-block;padding:1px 9px;border:1px solid #000;border-radius:4px;font-size:12.5px;font-weight:800;margin-bottom:4px}.sg4m26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:13.5px;font-weight:800;flex-wrap:wrap}.sg4m26-studentRow{display:flex;justify-content:space-between;gap:8px;margin-top:7px;padding-top:6px;border-top:1px dashed #555;font-size:13px;font-weight:700;flex-wrap:wrap}.sg4m26-sec{margin-bottom:10px}.sg4m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:15.5px;font-weight:800;margin:11px 0 6px;padding-bottom:2px;border-bottom:1px solid #94a3b8}.sg4m26-qmarks{font-size:13px;font-weight:800;white-space:nowrap;margin-left:8px}.sg4m26-qblock{margin:6px 0 9px;break-inside:avoid}.sg4m26-q{margin:4px 0 3px 8px;font-weight:700}.sg4m26-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 8px;margin:3px 0 5px 20px;font-size:13.8px;font-weight:600}.sg4m26-matchTbl{width:92%;margin:5px 0 8px 20px;border-collapse:collapse;font-size:13.8px}.sg4m26-matchTbl th,.sg4m26-matchTbl td{border:1px solid #333;padding:4px 8px;text-align:left}.sg4m26-matchTbl th{background:#f1f5f9;font-weight:800}.sg4m26-picBox{margin:5px 0 7px 20px;padding:6px 10px;border:1px solid #64748b;border-radius:6px;display:inline-block}.sg4m26-picBox svg{display:block;max-width:220px;height:auto}.sg4m26-ansLine{display:flex;align-items:flex-end;gap:7px;margin:5px 0 10px 20px;font-size:13.5px;font-weight:700}.sg4m26-line{flex:1;height:22px;border-bottom:1.2px dotted #444}.sg4m26-box{width:94%;height:80px;margin:5px 0 10px 20px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,#e2e8f0 25px,#e2e8f0 26px)}.sg4m26-medbox{height:112px}.sg4m26-longbox{height:144px}.sg4m26-watermark{position:fixed;right:12mm;bottom:7mm;font-size:9.5px;color:rgba(0,0,0,.44);font-style:italic;font-weight:800;letter-spacing:.4px}";
+  var fr=document.createElement("iframe");
+  fr.style.cssText="position:fixed;right:0;bottom:0;width:0;height:0;border:0";
+  document.body.appendChild(fr);
+  var doc=fr.contentWindow.document;
+  doc.open();
+  doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 4 थी गणित LBA प्रश्नपत्रिका - SmartGuruji</title><style>'+pCss+'</style></head><body>'+clone.outerHTML+'</body></html>');
+  doc.close();
+  setTimeout(function(){try{fr.contentWindow.focus();fr.contentWindow.print();}finally{setTimeout(function(){fr.remove();},2000);}},600);
+});
+}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initSg4Math26);}
+else{initSg4Math26();}
 })();
 </script>
 </body>
